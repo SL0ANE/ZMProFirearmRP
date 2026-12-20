@@ -12,8 +12,8 @@
 
 启用后会隐藏原版准星，动态准星需要配套数据包。更新资源包后可按 F3 + T 重新加载。
 
-[操作与领取命令](ZMProFirearm.txt) · [详细说明](README.txt)
+[领取命令与操作说明](https://github.com/SL0ANE/ZMProFirearmDP#领取与操作)
 
-## 素材来源
+## 第三方素材
 
-[CREDITS.txt](CREDITS.txt) 列出的 Loy / 晴路卡模型采用 [CC0 1.0](CC0.txt)。包内还包含来自 Counter-Strike 2 的音效和 [AWP 开镜纹理](CS2_SCOPE_SOURCE.txt)，这些素材不在上述 CC0 声明范围内。
+资源包中的部分音效和 AWP 开镜纹理来自 Valve 的 Counter-Strike 2。
