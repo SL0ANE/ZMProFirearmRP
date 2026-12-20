@@ -1,0 +1,126 @@
+{
+  "parent": "firearms:item/shotgun/1311",
+  "textures": {
+    "case": "firearms:item/casing/shotgun_shell"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        5.98,
+        7.15
+      ],
+      "to": [
+        8.2,
+        7.97,
+        8.15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            3,
+            2
+          ],
+          "texture": "#case"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            3,
+            4
+          ],
+          "texture": "#case"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            4,
+            2
+          ],
+          "texture": "#case"
+        },
+        "west": {
+          "uv": [
+            3,
+            2,
+            4,
+            4
+          ],
+          "texture": "#case"
+        },
+        "up": {
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "texture": "#case"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "texture": "#case"
+        }
+      },
+      "rotation": {
+        "angle": -86,
+        "axis": "x",
+        "origin": [
+          7.7,
+          6.97,
+          7.65
+        ]
+      }
+    },
+    {
+      "from": [
+        6.95,
+        5.97,
+        6.9
+      ],
+      "to": [
+        8.45,
+        5.97,
+        8.4
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#case"
+        },
+        "down": {
+          "uv": [
+            0,
+            2,
+            2,
+            4
+          ],
+          "texture": "#case"
+        }
+      },
+      "rotation": {
+        "angle": -86,
+        "axis": "x",
+        "origin": [
+          7.7,
+          6.97,
+          7.65
+        ]
+      }
+    }
+  ]
+}

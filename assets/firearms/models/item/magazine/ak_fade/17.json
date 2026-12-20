@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/ak",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/ak_fade/17",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/ak"
+  }
+}

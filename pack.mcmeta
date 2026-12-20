@@ -1,0 +1,16 @@
+{
+	"pack": {
+		"description": {
+			"translate": "firearms.pack.resources",
+			"fallback": "ZMProFirearm · Made by L0Y"
+		},
+		"min_format": [
+			104,
+			0
+		],
+		"max_format": [
+			104,
+			0
+		]
+	}
+}

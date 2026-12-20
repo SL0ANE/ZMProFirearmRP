@@ -1,0 +1,44 @@
+{
+	"parent": "firearms:item/famas/1",
+	"ambientocclusion": false,
+	"textures": {
+		"flash": "firearms:item/flame/cross"
+	},
+	"elements": [
+		{
+			"from": [
+				3.0,
+				4.9,
+				-10.045
+			],
+			"to": [
+				13.0,
+				14.9,
+				-10.045
+			],
+			"light_emission": 15,
+			"faces": {
+				"north": {
+					"texture": "#flash",
+					"uv": [
+						0.0,
+						0.0,
+						5.0,
+						5.0
+					],
+					"tintindex": 0
+				},
+				"south": {
+					"texture": "#flash",
+					"uv": [
+						0.0,
+						5.0,
+						5.0,
+						10.0
+					],
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

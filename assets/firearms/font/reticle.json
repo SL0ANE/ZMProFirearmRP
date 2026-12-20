@@ -1,0 +1,50 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "firearms:font/compact.png",
+      "height": 8,
+      "ascent": 1,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/ak.png",
+      "height": 8,
+      "ascent": 1,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/nova.png",
+      "height": 8,
+      "ascent": 1,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/reticle.png",
+      "ascent": 5,
+      "height": 16,
+      "chars": [
+        "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/nova_move.png",
+      "height": 16,
+      "ascent": 5,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

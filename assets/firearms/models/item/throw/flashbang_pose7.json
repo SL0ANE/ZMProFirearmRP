@@ -1,0 +1,73 @@
+{
+	"parent": "firearms:item/throw/flashbang_1",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				-21.95,
+				6.5,
+				-20.54
+			],
+			"translation": [
+				-4.535,
+				6.283,
+				-0.224
+			],
+			"scale": [
+				0.79,
+				0.79,
+				0.79
+			]
+		},
+		"thirdperson_righthand": {
+			"rotation": [
+				-40.78,
+				0,
+				-15.68
+			],
+			"translation": [
+				0,
+				2.316,
+				0.09300000000000008
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-21.95,
+				6.5,
+				-20.54
+			],
+			"translation": [
+				-4.535,
+				6.283,
+				-0.224
+			],
+			"scale": [
+				0.79,
+				0.79,
+				0.79
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				-40.78,
+				0,
+				-15.68
+			],
+			"translation": [
+				0,
+				2.316,
+				0.09300000000000008
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		}
+	}
+}

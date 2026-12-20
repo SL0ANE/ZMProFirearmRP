@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/awp",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/awp_fade/15",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/awp"
+  }
+}

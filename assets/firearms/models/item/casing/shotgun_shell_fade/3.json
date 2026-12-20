@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/casing/shotgun_shell",
+  "textures": {
+    "case": {
+      "sprite": "firearms:item/casing/shotgun_shell_fade/3",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/casing/shotgun_shell"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": 1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/bow_charge.png",
+      "ascent": -1,
+      "height": 4,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

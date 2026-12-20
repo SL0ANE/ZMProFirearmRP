@@ -1,0 +1,851 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_0",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_1",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_2",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_3",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_4",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_5",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_6",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_7",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_8",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_9",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_10",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_11",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 12,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_12",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 13,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_13",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 14,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_14",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 15,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_15",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 16,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_16",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 17,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_17",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 18,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_18",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 19,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_19",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 20,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_20",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 21,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_21",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 22,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_22",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 23,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_23",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 24,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_24",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 25,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_25",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 26,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_26",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 27,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_27",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 28,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_28",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 29,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_29",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 30,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_30",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 31,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_31",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 32,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_32",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 33,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_33",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 34,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_34",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 35,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_35",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 36,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_36",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 37,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_37",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 38,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_38",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 39,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_39",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 40,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_40",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 41,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_41",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 42,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_42",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 43,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_43",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 44,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_44",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 45,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_45",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 46,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_46",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 47,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_47",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 48,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_48",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 49,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_49",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 50,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_50",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 51,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_51",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 52,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_52",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 53,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_53",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 54,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_54",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 55,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_55",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 56,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_56",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 57,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_57",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 58,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_58",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 59,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_59",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 60,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_60",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 61,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_61",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 62,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_62",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 63,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firearms:item/smoke/smooth_63",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": 14539213
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "firearms:item/smoke/smooth_1",
+      "tints": [
+        {
+          "type": "minecraft:dye",
+          "default": 14539213
+        }
+      ]
+    }
+  }
+}

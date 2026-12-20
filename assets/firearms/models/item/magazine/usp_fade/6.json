@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/usp",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/usp_fade/6",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/usp"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/casing/bullet",
+  "textures": {
+    "case": {
+      "sprite": "firearms:item/casing/bullet_fade/9",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/casing/bullet"
+  }
+}

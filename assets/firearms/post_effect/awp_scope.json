@@ -1,0 +1,78 @@
+{
+  "targets": {
+    "swap": {},
+    "antialiased": {}
+  },
+  "passes": [
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "firearms:post/awp_fxaa",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "minecraft:main",
+          "bilinear": true
+        }
+      ],
+      "output": "antialiased"
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "firearms:post/awp_scope",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "antialiased",
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Mask",
+          "location": "firearms:cs2_scope_circle",
+          "width": 512,
+          "height": 512,
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Lens",
+          "location": "firearms:cs2_scope_lens",
+          "width": 512,
+          "height": 512,
+          "bilinear": true
+        },
+        {
+          "sampler_name": "Line",
+          "location": "firearms:cs2_scope_line",
+          "width": 64,
+          "height": 64,
+          "bilinear": true
+        }
+      ],
+      "output": "swap"
+    },
+    {
+      "vertex_shader": "minecraft:core/screentriangle",
+      "fragment_shader": "minecraft:post/blit",
+      "inputs": [
+        {
+          "sampler_name": "In",
+          "target": "swap"
+        }
+      ],
+      "output": "minecraft:main",
+      "uniforms": {
+        "BlitConfig": [
+          {
+            "name": "ColorModulate",
+            "type": "vec4",
+            "value": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

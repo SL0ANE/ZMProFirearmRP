@@ -1,0 +1,1778 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "firstperson_righthand",
+          "firstperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:charge_type",
+          "cases": [
+            {
+              "when": "arrow",
+              "model": {
+                "type": "minecraft:range_dispatch",
+                "property": "minecraft:custom_model_data",
+                "index": 0,
+                "entries": [
+                  {
+                    "threshold": 0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/0"
+                    }
+                  },
+                  {
+                    "threshold": 1,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/1"
+                    }
+                  },
+                  {
+                    "threshold": 2,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/2"
+                    }
+                  },
+                  {
+                    "threshold": 3,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/3"
+                    }
+                  },
+                  {
+                    "threshold": 4,
+                    "model": {
+                      "type": "minecraft:composite",
+                      "models": [
+                        {
+                          "type": "minecraft:model",
+                          "model": "firearms:item/m4a1_crossbow/4"
+                        },
+                        {
+                          "type": "minecraft:select",
+                          "property": "minecraft:display_context",
+                          "cases": [
+                            {
+                              "when": [
+                                "firstperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_righthand",
+                                "thirdperson_lefthand"
+                              ],
+                              "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 1,
+                                "entries": [
+                                  {
+                                    "threshold": 0,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/m4a1_crossbow/flash_4_diagonal",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "threshold": 1,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/m4a1_crossbow/flash_4_cross",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ],
+                                "fallback": {
+                                  "type": "minecraft:empty"
+                                }
+                              }
+                            }
+                          ],
+                          "fallback": {
+                            "type": "minecraft:empty"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 5,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/5"
+                    }
+                  },
+                  {
+                    "threshold": 6,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/6"
+                    }
+                  },
+                  {
+                    "threshold": 7,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/7"
+                    }
+                  },
+                  {
+                    "threshold": 8,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/8"
+                    }
+                  },
+                  {
+                    "threshold": 9,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/9"
+                    }
+                  },
+                  {
+                    "threshold": 10,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/10"
+                    }
+                  },
+                  {
+                    "threshold": 11,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/11"
+                    }
+                  },
+                  {
+                    "threshold": 12,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/12"
+                    }
+                  },
+                  {
+                    "threshold": 13,
+                    "model": {
+                      "type": "minecraft:composite",
+                      "models": [
+                        {
+                          "type": "minecraft:model",
+                          "model": "firearms:item/m4a1_crossbow/13"
+                        },
+                        {
+                          "type": "minecraft:select",
+                          "property": "minecraft:display_context",
+                          "cases": [
+                            {
+                              "when": [
+                                "firstperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_righthand",
+                                "thirdperson_lefthand"
+                              ],
+                              "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 1,
+                                "entries": [
+                                  {
+                                    "threshold": 0,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/m4a1_crossbow/flash_13_diagonal",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "threshold": 1,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/m4a1_crossbow/flash_13_cross",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ],
+                                "fallback": {
+                                  "type": "minecraft:empty"
+                                }
+                              }
+                            }
+                          ],
+                          "fallback": {
+                            "type": "minecraft:empty"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 14,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/14"
+                    }
+                  },
+                  {
+                    "threshold": 15,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/15"
+                    }
+                  },
+                  {
+                    "threshold": 16,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/16"
+                    }
+                  },
+                  {
+                    "threshold": 17,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/17"
+                    }
+                  },
+                  {
+                    "threshold": 18,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/18"
+                    }
+                  },
+                  {
+                    "threshold": 19,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/19"
+                    }
+                  },
+                  {
+                    "threshold": 20,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/20"
+                    }
+                  },
+                  {
+                    "threshold": 21,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/21"
+                    }
+                  },
+                  {
+                    "threshold": 22,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/22"
+                    }
+                  },
+                  {
+                    "threshold": 23,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/23"
+                    }
+                  },
+                  {
+                    "threshold": 24,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/24"
+                    }
+                  },
+                  {
+                    "threshold": 25,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/25"
+                    }
+                  },
+                  {
+                    "threshold": 26,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/26"
+                    }
+                  },
+                  {
+                    "threshold": 27,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/27"
+                    }
+                  },
+                  {
+                    "threshold": 28,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/28"
+                    }
+                  },
+                  {
+                    "threshold": 29,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/29"
+                    }
+                  },
+                  {
+                    "threshold": 30,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/30"
+                    }
+                  },
+                  {
+                    "threshold": 31,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/31"
+                    }
+                  },
+                  {
+                    "threshold": 32,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/32"
+                    }
+                  },
+                  {
+                    "threshold": 33,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/33"
+                    }
+                  },
+                  {
+                    "threshold": 34,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/34"
+                    }
+                  },
+                  {
+                    "threshold": 35,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/35"
+                    }
+                  },
+                  {
+                    "threshold": 80,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_80_pose"
+                    }
+                  },
+                  {
+                    "threshold": 81,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_81_pose"
+                    }
+                  },
+                  {
+                    "threshold": 82,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_82_pose"
+                    }
+                  },
+                  {
+                    "threshold": 83,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_83_pose"
+                    }
+                  },
+                  {
+                    "threshold": 84,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_84_pose"
+                    }
+                  },
+                  {
+                    "threshold": 85,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_85_pose"
+                    }
+                  },
+                  {
+                    "threshold": 86,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_86_pose"
+                    }
+                  },
+                  {
+                    "threshold": 87,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_87_pose"
+                    }
+                  },
+                  {
+                    "threshold": 88,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/draw_88_pose"
+                    }
+                  },
+                  {
+                    "threshold": 110,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/110"
+                    }
+                  },
+                  {
+                    "threshold": 111,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/111"
+                    }
+                  },
+                  {
+                    "threshold": 112,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/112"
+                    }
+                  },
+                  {
+                    "threshold": 113,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/113"
+                    }
+                  },
+                  {
+                    "threshold": 114,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/114"
+                    }
+                  },
+                  {
+                    "threshold": 115,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/115"
+                    }
+                  },
+                  {
+                    "threshold": 116,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/116"
+                    }
+                  },
+                  {
+                    "threshold": 117,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/117"
+                    }
+                  },
+                  {
+                    "threshold": 118,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/118"
+                    }
+                  },
+                  {
+                    "threshold": 130,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/130"
+                    }
+                  },
+                  {
+                    "threshold": 131,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/131"
+                    }
+                  },
+                  {
+                    "threshold": 132,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/132"
+                    }
+                  },
+                  {
+                    "threshold": 133,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/133"
+                    }
+                  },
+                  {
+                    "threshold": 180,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/180"
+                    }
+                  },
+                  {
+                    "threshold": 181,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/181"
+                    }
+                  },
+                  {
+                    "threshold": 182,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/182"
+                    }
+                  },
+                  {
+                    "threshold": 183,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/183"
+                    }
+                  },
+                  {
+                    "threshold": 184,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/184"
+                    }
+                  },
+                  {
+                    "threshold": 185,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/185"
+                    }
+                  },
+                  {
+                    "threshold": 186,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/186"
+                    }
+                  },
+                  {
+                    "threshold": 187,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/187"
+                    }
+                  },
+                  {
+                    "threshold": 188,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/188"
+                    }
+                  },
+                  {
+                    "threshold": 189,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1_crossbow/189"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1_crossbow/0"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              {
+                "threshold": 0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/0"
+                }
+              },
+              {
+                "threshold": 1,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/1"
+                }
+              },
+              {
+                "threshold": 2,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/2"
+                }
+              },
+              {
+                "threshold": 3,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/3"
+                }
+              },
+              {
+                "threshold": 4,
+                "model": {
+                  "type": "minecraft:composite",
+                  "models": [
+                    {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1/4"
+                    },
+                    {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "firstperson_righthand",
+                            "firstperson_lefthand",
+                            "thirdperson_righthand",
+                            "thirdperson_lefthand"
+                          ],
+                          "model": {
+                            "type": "minecraft:range_dispatch",
+                            "property": "minecraft:custom_model_data",
+                            "index": 1,
+                            "entries": [
+                              {
+                                "threshold": 0,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/m4a1/flash_4_diagonal",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "threshold": 1,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/m4a1/flash_4_cross",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "fallback": {
+                              "type": "minecraft:empty"
+                            }
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "threshold": 5,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/5"
+                }
+              },
+              {
+                "threshold": 6,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/6"
+                }
+              },
+              {
+                "threshold": 7,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/7"
+                }
+              },
+              {
+                "threshold": 8,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/8"
+                }
+              },
+              {
+                "threshold": 9,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/9"
+                }
+              },
+              {
+                "threshold": 10,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/10"
+                }
+              },
+              {
+                "threshold": 11,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/11"
+                }
+              },
+              {
+                "threshold": 12,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/12"
+                }
+              },
+              {
+                "threshold": 13,
+                "model": {
+                  "type": "minecraft:composite",
+                  "models": [
+                    {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/m4a1/13"
+                    },
+                    {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "firstperson_righthand",
+                            "firstperson_lefthand",
+                            "thirdperson_righthand",
+                            "thirdperson_lefthand"
+                          ],
+                          "model": {
+                            "type": "minecraft:range_dispatch",
+                            "property": "minecraft:custom_model_data",
+                            "index": 1,
+                            "entries": [
+                              {
+                                "threshold": 0,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/m4a1/flash_13_diagonal",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "threshold": 1,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/m4a1/flash_13_cross",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "fallback": {
+                              "type": "minecraft:empty"
+                            }
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "threshold": 14,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/14"
+                }
+              },
+              {
+                "threshold": 15,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/15"
+                }
+              },
+              {
+                "threshold": 16,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/16"
+                }
+              },
+              {
+                "threshold": 17,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/17"
+                }
+              },
+              {
+                "threshold": 18,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/18"
+                }
+              },
+              {
+                "threshold": 19,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/19"
+                }
+              },
+              {
+                "threshold": 20,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/20"
+                }
+              },
+              {
+                "threshold": 21,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/21"
+                }
+              },
+              {
+                "threshold": 22,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/22"
+                }
+              },
+              {
+                "threshold": 23,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/23"
+                }
+              },
+              {
+                "threshold": 24,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/24"
+                }
+              },
+              {
+                "threshold": 25,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/25"
+                }
+              },
+              {
+                "threshold": 26,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/26"
+                }
+              },
+              {
+                "threshold": 27,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/27"
+                }
+              },
+              {
+                "threshold": 28,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/28"
+                }
+              },
+              {
+                "threshold": 29,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/29"
+                }
+              },
+              {
+                "threshold": 30,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/30"
+                }
+              },
+              {
+                "threshold": 31,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/31"
+                }
+              },
+              {
+                "threshold": 32,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/32"
+                }
+              },
+              {
+                "threshold": 33,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/33"
+                }
+              },
+              {
+                "threshold": 34,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/34"
+                }
+              },
+              {
+                "threshold": 35,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/35"
+                }
+              },
+              {
+                "threshold": 80,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_80_pose"
+                }
+              },
+              {
+                "threshold": 81,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_81_pose"
+                }
+              },
+              {
+                "threshold": 82,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_82_pose"
+                }
+              },
+              {
+                "threshold": 83,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_83_pose"
+                }
+              },
+              {
+                "threshold": 84,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_84_pose"
+                }
+              },
+              {
+                "threshold": 85,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_85_pose"
+                }
+              },
+              {
+                "threshold": 86,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_86_pose"
+                }
+              },
+              {
+                "threshold": 87,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_87_pose"
+                }
+              },
+              {
+                "threshold": 88,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/draw_88_pose"
+                }
+              },
+              {
+                "threshold": 110,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/110"
+                }
+              },
+              {
+                "threshold": 111,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/111"
+                }
+              },
+              {
+                "threshold": 112,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/112"
+                }
+              },
+              {
+                "threshold": 113,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/113"
+                }
+              },
+              {
+                "threshold": 114,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/114"
+                }
+              },
+              {
+                "threshold": 115,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/115"
+                }
+              },
+              {
+                "threshold": 116,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/116"
+                }
+              },
+              {
+                "threshold": 117,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/117"
+                }
+              },
+              {
+                "threshold": 118,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/118"
+                }
+              },
+              {
+                "threshold": 130,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/130"
+                }
+              },
+              {
+                "threshold": 131,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/131"
+                }
+              },
+              {
+                "threshold": 132,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/132"
+                }
+              },
+              {
+                "threshold": 133,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/133"
+                }
+              },
+              {
+                "threshold": 180,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/180"
+                }
+              },
+              {
+                "threshold": 181,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/181"
+                }
+              },
+              {
+                "threshold": 182,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/182"
+                }
+              },
+              {
+                "threshold": 183,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/183"
+                }
+              },
+              {
+                "threshold": 184,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/184"
+                }
+              },
+              {
+                "threshold": 185,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/185"
+                }
+              },
+              {
+                "threshold": 186,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/186"
+                }
+              },
+              {
+                "threshold": 187,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/187"
+                }
+              },
+              {
+                "threshold": 188,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/188"
+                }
+              },
+              {
+                "threshold": 189,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/m4a1/189"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "firearms:item/m4a1/0"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "entries": [
+        {
+          "threshold": 0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/0"
+          }
+        },
+        {
+          "threshold": 1,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/1"
+          }
+        },
+        {
+          "threshold": 2,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/2"
+          }
+        },
+        {
+          "threshold": 3,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/3"
+          }
+        },
+        {
+          "threshold": 4,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "firearms:item/m4a1_crossbow/4"
+              },
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "firstperson_righthand",
+                      "firstperson_lefthand",
+                      "thirdperson_righthand",
+                      "thirdperson_lefthand"
+                    ],
+                    "model": {
+                      "type": "minecraft:range_dispatch",
+                      "property": "minecraft:custom_model_data",
+                      "index": 1,
+                      "entries": [
+                        {
+                          "threshold": 0,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/m4a1_crossbow/flash_4_diagonal",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "threshold": 1,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/m4a1_crossbow/flash_4_cross",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:empty"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 5,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/5"
+          }
+        },
+        {
+          "threshold": 6,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/6"
+          }
+        },
+        {
+          "threshold": 7,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/7"
+          }
+        },
+        {
+          "threshold": 8,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/8"
+          }
+        },
+        {
+          "threshold": 9,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/9"
+          }
+        },
+        {
+          "threshold": 10,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/10"
+          }
+        },
+        {
+          "threshold": 11,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/11"
+          }
+        },
+        {
+          "threshold": 12,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/12"
+          }
+        },
+        {
+          "threshold": 13,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "firearms:item/m4a1_crossbow/13"
+              },
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "firstperson_righthand",
+                      "firstperson_lefthand",
+                      "thirdperson_righthand",
+                      "thirdperson_lefthand"
+                    ],
+                    "model": {
+                      "type": "minecraft:range_dispatch",
+                      "property": "minecraft:custom_model_data",
+                      "index": 1,
+                      "entries": [
+                        {
+                          "threshold": 0,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/m4a1_crossbow/flash_13_diagonal",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "threshold": 1,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/m4a1_crossbow/flash_13_cross",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:empty"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 14,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/14"
+          }
+        },
+        {
+          "threshold": 15,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/15"
+          }
+        },
+        {
+          "threshold": 16,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/16"
+          }
+        },
+        {
+          "threshold": 17,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/17"
+          }
+        },
+        {
+          "threshold": 18,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/18"
+          }
+        },
+        {
+          "threshold": 19,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/19"
+          }
+        },
+        {
+          "threshold": 20,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/20"
+          }
+        },
+        {
+          "threshold": 21,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/21"
+          }
+        },
+        {
+          "threshold": 22,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/22"
+          }
+        },
+        {
+          "threshold": 23,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/23"
+          }
+        },
+        {
+          "threshold": 24,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/24"
+          }
+        },
+        {
+          "threshold": 25,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/25"
+          }
+        },
+        {
+          "threshold": 26,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/26"
+          }
+        },
+        {
+          "threshold": 27,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/27"
+          }
+        },
+        {
+          "threshold": 28,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/28"
+          }
+        },
+        {
+          "threshold": 29,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/29"
+          }
+        },
+        {
+          "threshold": 30,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/30"
+          }
+        },
+        {
+          "threshold": 31,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/31"
+          }
+        },
+        {
+          "threshold": 32,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/32"
+          }
+        },
+        {
+          "threshold": 33,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/33"
+          }
+        },
+        {
+          "threshold": 34,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/34"
+          }
+        },
+        {
+          "threshold": 35,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/35"
+          }
+        },
+        {
+          "threshold": 80,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/0"
+          }
+        },
+        {
+          "threshold": 110,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/110"
+          }
+        },
+        {
+          "threshold": 111,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/111"
+          }
+        },
+        {
+          "threshold": 112,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/112"
+          }
+        },
+        {
+          "threshold": 113,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/113"
+          }
+        },
+        {
+          "threshold": 114,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/114"
+          }
+        },
+        {
+          "threshold": 115,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/115"
+          }
+        },
+        {
+          "threshold": 116,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/116"
+          }
+        },
+        {
+          "threshold": 117,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/117"
+          }
+        },
+        {
+          "threshold": 118,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/118"
+          }
+        },
+        {
+          "threshold": 130,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/130"
+          }
+        },
+        {
+          "threshold": 131,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/131"
+          }
+        },
+        {
+          "threshold": 132,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/132"
+          }
+        },
+        {
+          "threshold": 133,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/133"
+          }
+        },
+        {
+          "threshold": 180,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/180"
+          }
+        },
+        {
+          "threshold": 181,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/181"
+          }
+        },
+        {
+          "threshold": 182,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/182"
+          }
+        },
+        {
+          "threshold": 183,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/183"
+          }
+        },
+        {
+          "threshold": 184,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/184"
+          }
+        },
+        {
+          "threshold": 185,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/185"
+          }
+        },
+        {
+          "threshold": 186,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/186"
+          }
+        },
+        {
+          "threshold": 187,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/187"
+          }
+        },
+        {
+          "threshold": 188,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/188"
+          }
+        },
+        {
+          "threshold": 189,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/m4a1_crossbow/189"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "firearms:item/m4a1_crossbow/0"
+      }
+    }
+  },
+  "swap_animation_scale": 0
+}

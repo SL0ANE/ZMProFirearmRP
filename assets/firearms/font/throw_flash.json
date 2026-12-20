@@ -1,0 +1,28 @@
+{
+	"providers": [
+		{
+			"type": "bitmap",
+			"file": "firearms:font/throw_flash.png",
+			"height": 2048,
+			"ascent": 1019,
+			"chars": [
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				"",
+				""
+			]
+		}
+	]
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/m4a1",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/m4a1_fade/11",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/m4a1"
+  }
+}

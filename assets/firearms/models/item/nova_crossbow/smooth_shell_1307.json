@@ -1,0 +1,126 @@
+{
+  "parent": "firearms:item/nova_crossbow/1307",
+  "textures": {
+    "case": "firearms:item/casing/shotgun_shell"
+  },
+  "elements": [
+    {
+      "from": [
+        5.7,
+        2.96,
+        10.75
+      ],
+      "to": [
+        6.7,
+        4.95,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            0,
+            3,
+            2
+          ],
+          "texture": "#case"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            3,
+            4
+          ],
+          "texture": "#case"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            4,
+            2
+          ],
+          "texture": "#case"
+        },
+        "west": {
+          "uv": [
+            3,
+            2,
+            4,
+            4
+          ],
+          "texture": "#case"
+        },
+        "up": {
+          "uv": [
+            0,
+            4,
+            1,
+            5
+          ],
+          "texture": "#case"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            5,
+            1
+          ],
+          "texture": "#case"
+        }
+      },
+      "rotation": {
+        "angle": -57,
+        "axis": "x",
+        "origin": [
+          6.2,
+          3.95,
+          11.25
+        ]
+      }
+    },
+    {
+      "from": [
+        5.45,
+        2.95,
+        10.5
+      ],
+      "to": [
+        6.95,
+        2.95,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#case"
+        },
+        "down": {
+          "uv": [
+            0,
+            2,
+            2,
+            4
+          ],
+          "texture": "#case"
+        }
+      },
+      "rotation": {
+        "angle": -57,
+        "axis": "x",
+        "origin": [
+          6.2,
+          3.95,
+          11.25
+        ]
+      }
+    }
+  ]
+}

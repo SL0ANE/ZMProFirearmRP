@@ -1,0 +1,73 @@
+{
+	"parent": "firearms:item/throw/smoke_1",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				42.0,
+				-16.0,
+				38.0
+			],
+			"translation": [
+				-1.94,
+				4.5,
+				1.43
+			],
+			"scale": [
+				0.6478,
+				0.6478,
+				0.6478
+			]
+		},
+		"thirdperson_righthand": {
+			"rotation": [
+				46.0,
+				3.0,
+				27.0
+			],
+			"translation": [
+				1.6,
+				-1.6,
+				2.7
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				42.0,
+				-16.0,
+				38.0
+			],
+			"translation": [
+				-1.94,
+				4.5,
+				1.43
+			],
+			"scale": [
+				0.6478,
+				0.6478,
+				0.6478
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				46.0,
+				3.0,
+				27.0
+			],
+			"translation": [
+				1.6,
+				-1.6,
+				2.7
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		}
+	}
+}

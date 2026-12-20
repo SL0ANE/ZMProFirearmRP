@@ -1,0 +1,20 @@
+Model assets by Loy / 晴路卡 • CC0 1.0
+https://github.com/SL0ANE/Loy-s-Goodies
+Commit afbb7695b09de0ed8ee3aa97732ff7c3d367520c
+230424_usp.bbmodel
+230423_ak47.bbmodel
+230503_nova.bbmodel
+230425_awp.bbmodel
+220330_m4a1_0.bbmodel
+220330_m4a1_1.bbmodel
+220331_revoler.bbmodel
+230418_shotgun.bbmodel
+230419_pistol.bbmodel
+230424_shotgun.bbmodel
+230425_desert_eagle.bbmodel
+230425_golden_desert_eagle.bbmodel
+230425_r8_revoler.bbmodel
+230426_glock_18.bbmodel
+230427_famas.bbmodel
+230428_mac_10.bbmodel
+230429_p90.bbmodel

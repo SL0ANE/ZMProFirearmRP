@@ -1,0 +1,85 @@
+{
+  "textures": {
+    "skin": "firearms:item/glock",
+    "particle": "#skin"
+  },
+  "elements": [
+    {
+      "from": [
+        7.605,
+        6.1,
+        7.1
+      ],
+      "to": [
+        8.395,
+        9.9,
+        8.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            7,
+            10
+          ],
+          "texture": "#skin"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "texture": "#skin"
+        },
+        "south": {
+          "uv": [
+            7,
+            6,
+            8,
+            10
+          ],
+          "texture": "#skin"
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            4,
+            4
+          ],
+          "texture": "#skin"
+        },
+        "up": {
+          "uv": [
+            6,
+            2,
+            7,
+            4
+          ],
+          "texture": "#skin"
+        },
+        "down": {
+          "uv": [
+            7,
+            2,
+            8,
+            4
+          ],
+          "texture": "#skin"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          10,
+          7
+        ],
+        "axis": "x",
+        "angle": -22.5
+      }
+    }
+  ]
+}

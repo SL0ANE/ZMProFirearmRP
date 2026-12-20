@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/famas",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/famas_fade/13",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/famas"
+  }
+}

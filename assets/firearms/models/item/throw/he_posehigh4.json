@@ -1,0 +1,73 @@
+{
+	"parent": "firearms:item/throw/he_1",
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				-55.459,
+				15.5958,
+				-40.0756
+			],
+			"translation": [
+				-2.6002,
+				9.345,
+				0.88
+			],
+			"scale": [
+				0.8391,
+				0.8391,
+				0.8391
+			]
+		},
+		"thirdperson_righthand": {
+			"rotation": [
+				-104.3171,
+				10.995,
+				-31.9978
+			],
+			"translation": [
+				1.0628,
+				5.5878,
+				2.8705
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		},
+		"firstperson_lefthand": {
+			"rotation": [
+				-55.459,
+				15.5958,
+				-40.0756
+			],
+			"translation": [
+				-2.6002,
+				9.345,
+				0.88
+			],
+			"scale": [
+				0.8391,
+				0.8391,
+				0.8391
+			]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [
+				-104.3171,
+				10.995,
+				-31.9978
+			],
+			"translation": [
+				1.0628,
+				5.5878,
+				2.8705
+			],
+			"scale": [
+				0.84,
+				0.84,
+				0.84
+			]
+		}
+	}
+}

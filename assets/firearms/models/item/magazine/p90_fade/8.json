@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/p90",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/p90_fade/8",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/p90"
+  }
+}

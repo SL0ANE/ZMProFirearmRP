@@ -1,0 +1,144 @@
+{
+  "textures": {
+    "skin": "firearms:item/p90",
+    "particle": "#skin"
+  },
+  "elements": [
+    {
+      "from": [
+        7,
+        7.5,
+        10.25
+      ],
+      "to": [
+        9,
+        8.5,
+        12.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#skin",
+          "uv": [
+            9,
+            4.5,
+            10,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#skin",
+          "uv": [
+            1,
+            10.5,
+            2,
+            11
+          ]
+        },
+        "south": {
+          "texture": "#skin",
+          "uv": [
+            10.5,
+            2.5,
+            11.5,
+            3
+          ]
+        },
+        "west": {
+          "texture": "#skin",
+          "uv": [
+            3,
+            10.5,
+            4,
+            11
+          ]
+        },
+        "up": {
+          "texture": "#skin",
+          "uv": [
+            10,
+            4.5,
+            9,
+            3.5
+          ]
+        },
+        "down": {
+          "texture": "#skin",
+          "uv": [
+            6,
+            9,
+            5,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7.5,
+        -0.75
+      ],
+      "to": [
+        9,
+        8.5,
+        10.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#skin",
+          "uv": [
+            10.5,
+            3.5,
+            11.5,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#skin",
+          "uv": [
+            3,
+            6,
+            8.5,
+            6.5
+          ]
+        },
+        "south": {
+          "texture": "#skin",
+          "uv": [
+            10.5,
+            4,
+            11.5,
+            4.5
+          ]
+        },
+        "west": {
+          "texture": "#skin",
+          "uv": [
+            6,
+            3,
+            11.5,
+            3.5
+          ]
+        },
+        "up": {
+          "texture": "#skin",
+          "uv": [
+            4,
+            5.5,
+            3,
+            0
+          ]
+        },
+        "down": {
+          "texture": "#skin",
+          "uv": [
+            5,
+            0,
+            4,
+            5.5
+          ]
+        }
+      }
+    }
+  ]
+}

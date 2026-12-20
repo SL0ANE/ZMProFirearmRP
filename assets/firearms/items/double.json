@@ -1,0 +1,4445 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "firstperson_righthand",
+          "firstperson_lefthand"
+        ],
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:charge_type",
+          "cases": [
+            {
+              "when": "arrow",
+              "model": {
+                "type": "minecraft:range_dispatch",
+                "property": "minecraft:custom_model_data",
+                "index": 0,
+                "entries": [
+                  {
+                    "threshold": 0,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/0"
+                    }
+                  },
+                  {
+                    "threshold": 1,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1"
+                    }
+                  },
+                  {
+                    "threshold": 2,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/2"
+                    }
+                  },
+                  {
+                    "threshold": 3,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/3"
+                    }
+                  },
+                  {
+                    "threshold": 4,
+                    "model": {
+                      "type": "minecraft:composite",
+                      "models": [
+                        {
+                          "type": "minecraft:model",
+                          "model": "firearms:item/double_crossbow/4"
+                        },
+                        {
+                          "type": "minecraft:select",
+                          "property": "minecraft:display_context",
+                          "cases": [
+                            {
+                              "when": [
+                                "firstperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_righthand",
+                                "thirdperson_lefthand"
+                              ],
+                              "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 1,
+                                "entries": [
+                                  {
+                                    "threshold": 0,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/double_crossbow/flash_4_diagonal",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "threshold": 1,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/double_crossbow/flash_4_cross",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ],
+                                "fallback": {
+                                  "type": "minecraft:empty"
+                                }
+                              }
+                            }
+                          ],
+                          "fallback": {
+                            "type": "minecraft:empty"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 5,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/5"
+                    }
+                  },
+                  {
+                    "threshold": 6,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/6"
+                    }
+                  },
+                  {
+                    "threshold": 7,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/7"
+                    }
+                  },
+                  {
+                    "threshold": 8,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/8"
+                    }
+                  },
+                  {
+                    "threshold": 9,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/9"
+                    }
+                  },
+                  {
+                    "threshold": 10,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/10"
+                    }
+                  },
+                  {
+                    "threshold": 11,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/11"
+                    }
+                  },
+                  {
+                    "threshold": 12,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/12"
+                    }
+                  },
+                  {
+                    "threshold": 13,
+                    "model": {
+                      "type": "minecraft:composite",
+                      "models": [
+                        {
+                          "type": "minecraft:model",
+                          "model": "firearms:item/double_crossbow/13"
+                        },
+                        {
+                          "type": "minecraft:select",
+                          "property": "minecraft:display_context",
+                          "cases": [
+                            {
+                              "when": [
+                                "firstperson_righthand",
+                                "firstperson_lefthand",
+                                "thirdperson_righthand",
+                                "thirdperson_lefthand"
+                              ],
+                              "model": {
+                                "type": "minecraft:range_dispatch",
+                                "property": "minecraft:custom_model_data",
+                                "index": 1,
+                                "entries": [
+                                  {
+                                    "threshold": 0,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/double_crossbow/flash_13_diagonal",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "threshold": 1,
+                                    "model": {
+                                      "type": "minecraft:model",
+                                      "model": "firearms:item/double_crossbow/flash_13_cross",
+                                      "tints": [
+                                        {
+                                          "type": "minecraft:constant",
+                                          "value": -132613
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ],
+                                "fallback": {
+                                  "type": "minecraft:empty"
+                                }
+                              }
+                            }
+                          ],
+                          "fallback": {
+                            "type": "minecraft:empty"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "threshold": 14,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/14"
+                    }
+                  },
+                  {
+                    "threshold": 15,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/15"
+                    }
+                  },
+                  {
+                    "threshold": 16,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/16"
+                    }
+                  },
+                  {
+                    "threshold": 17,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/17"
+                    }
+                  },
+                  {
+                    "threshold": 18,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/18"
+                    }
+                  },
+                  {
+                    "threshold": 19,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/19"
+                    }
+                  },
+                  {
+                    "threshold": 20,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/20"
+                    }
+                  },
+                  {
+                    "threshold": 21,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/21"
+                    }
+                  },
+                  {
+                    "threshold": 22,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/22"
+                    }
+                  },
+                  {
+                    "threshold": 23,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/23"
+                    }
+                  },
+                  {
+                    "threshold": 24,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/24"
+                    }
+                  },
+                  {
+                    "threshold": 25,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/25"
+                    }
+                  },
+                  {
+                    "threshold": 26,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/26"
+                    }
+                  },
+                  {
+                    "threshold": 27,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/27"
+                    }
+                  },
+                  {
+                    "threshold": 28,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/28"
+                    }
+                  },
+                  {
+                    "threshold": 29,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/29"
+                    }
+                  },
+                  {
+                    "threshold": 30,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/30"
+                    }
+                  },
+                  {
+                    "threshold": 31,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/31"
+                    }
+                  },
+                  {
+                    "threshold": 32,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/32"
+                    }
+                  },
+                  {
+                    "threshold": 33,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/33"
+                    }
+                  },
+                  {
+                    "threshold": 34,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/34"
+                    }
+                  },
+                  {
+                    "threshold": 35,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/35"
+                    }
+                  },
+                  {
+                    "threshold": 80,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_80_pose"
+                    }
+                  },
+                  {
+                    "threshold": 81,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_81_pose"
+                    }
+                  },
+                  {
+                    "threshold": 82,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_82_pose"
+                    }
+                  },
+                  {
+                    "threshold": 83,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_83_pose"
+                    }
+                  },
+                  {
+                    "threshold": 84,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_84_pose"
+                    }
+                  },
+                  {
+                    "threshold": 85,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_85_pose"
+                    }
+                  },
+                  {
+                    "threshold": 86,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_86_pose"
+                    }
+                  },
+                  {
+                    "threshold": 87,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_87_pose"
+                    }
+                  },
+                  {
+                    "threshold": 88,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/draw_88_pose"
+                    }
+                  },
+                  {
+                    "threshold": 120,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/120"
+                    }
+                  },
+                  {
+                    "threshold": 121,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/121"
+                    }
+                  },
+                  {
+                    "threshold": 122,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/122"
+                    }
+                  },
+                  {
+                    "threshold": 123,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/123"
+                    }
+                  },
+                  {
+                    "threshold": 124,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/124"
+                    }
+                  },
+                  {
+                    "threshold": 125,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/125"
+                    }
+                  },
+                  {
+                    "threshold": 800,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/800"
+                    }
+                  },
+                  {
+                    "threshold": 801,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/801"
+                    }
+                  },
+                  {
+                    "threshold": 802,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/802"
+                    }
+                  },
+                  {
+                    "threshold": 803,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/803"
+                    }
+                  },
+                  {
+                    "threshold": 804,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/804"
+                    }
+                  },
+                  {
+                    "threshold": 805,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/805"
+                    }
+                  },
+                  {
+                    "threshold": 806,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/806"
+                    }
+                  },
+                  {
+                    "threshold": 807,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/807"
+                    }
+                  },
+                  {
+                    "threshold": 808,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/808"
+                    }
+                  },
+                  {
+                    "threshold": 809,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/809"
+                    }
+                  },
+                  {
+                    "threshold": 810,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/810"
+                    }
+                  },
+                  {
+                    "threshold": 811,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/811"
+                    }
+                  },
+                  {
+                    "threshold": 812,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/812"
+                    }
+                  },
+                  {
+                    "threshold": 813,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/813"
+                    }
+                  },
+                  {
+                    "threshold": 814,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/814"
+                    }
+                  },
+                  {
+                    "threshold": 815,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/815"
+                    }
+                  },
+                  {
+                    "threshold": 816,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/816"
+                    }
+                  },
+                  {
+                    "threshold": 817,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/817"
+                    }
+                  },
+                  {
+                    "threshold": 818,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/818"
+                    }
+                  },
+                  {
+                    "threshold": 819,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/819"
+                    }
+                  },
+                  {
+                    "threshold": 820,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/820"
+                    }
+                  },
+                  {
+                    "threshold": 821,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/821"
+                    }
+                  },
+                  {
+                    "threshold": 822,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/822"
+                    }
+                  },
+                  {
+                    "threshold": 823,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/823"
+                    }
+                  },
+                  {
+                    "threshold": 824,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/824"
+                    }
+                  },
+                  {
+                    "threshold": 825,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/825"
+                    }
+                  },
+                  {
+                    "threshold": 826,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/826"
+                    }
+                  },
+                  {
+                    "threshold": 827,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/827"
+                    }
+                  },
+                  {
+                    "threshold": 828,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/828"
+                    }
+                  },
+                  {
+                    "threshold": 829,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/829"
+                    }
+                  },
+                  {
+                    "threshold": 830,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/830"
+                    }
+                  },
+                  {
+                    "threshold": 831,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/831"
+                    }
+                  },
+                  {
+                    "threshold": 832,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/832"
+                    }
+                  },
+                  {
+                    "threshold": 833,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/833"
+                    }
+                  },
+                  {
+                    "threshold": 834,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/834"
+                    }
+                  },
+                  {
+                    "threshold": 835,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/835"
+                    }
+                  },
+                  {
+                    "threshold": 900,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/800"
+                    }
+                  },
+                  {
+                    "threshold": 901,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/801"
+                    }
+                  },
+                  {
+                    "threshold": 902,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/802"
+                    }
+                  },
+                  {
+                    "threshold": 903,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/803"
+                    }
+                  },
+                  {
+                    "threshold": 904,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/804"
+                    }
+                  },
+                  {
+                    "threshold": 905,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/805"
+                    }
+                  },
+                  {
+                    "threshold": 906,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/806"
+                    }
+                  },
+                  {
+                    "threshold": 907,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/807"
+                    }
+                  },
+                  {
+                    "threshold": 908,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/808"
+                    }
+                  },
+                  {
+                    "threshold": 909,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/809"
+                    }
+                  },
+                  {
+                    "threshold": 910,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/810"
+                    }
+                  },
+                  {
+                    "threshold": 911,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/811"
+                    }
+                  },
+                  {
+                    "threshold": 912,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/812"
+                    }
+                  },
+                  {
+                    "threshold": 913,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/813"
+                    }
+                  },
+                  {
+                    "threshold": 914,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/814"
+                    }
+                  },
+                  {
+                    "threshold": 915,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/915"
+                    }
+                  },
+                  {
+                    "threshold": 916,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/916"
+                    }
+                  },
+                  {
+                    "threshold": 917,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/917"
+                    }
+                  },
+                  {
+                    "threshold": 918,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/918"
+                    }
+                  },
+                  {
+                    "threshold": 919,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/919"
+                    }
+                  },
+                  {
+                    "threshold": 920,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/920"
+                    }
+                  },
+                  {
+                    "threshold": 921,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/921"
+                    }
+                  },
+                  {
+                    "threshold": 922,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/922"
+                    }
+                  },
+                  {
+                    "threshold": 923,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/823"
+                    }
+                  },
+                  {
+                    "threshold": 924,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/824"
+                    }
+                  },
+                  {
+                    "threshold": 925,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/825"
+                    }
+                  },
+                  {
+                    "threshold": 926,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/826"
+                    }
+                  },
+                  {
+                    "threshold": 927,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/827"
+                    }
+                  },
+                  {
+                    "threshold": 928,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/828"
+                    }
+                  },
+                  {
+                    "threshold": 929,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/829"
+                    }
+                  },
+                  {
+                    "threshold": 930,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/830"
+                    }
+                  },
+                  {
+                    "threshold": 931,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/831"
+                    }
+                  },
+                  {
+                    "threshold": 932,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/832"
+                    }
+                  },
+                  {
+                    "threshold": 933,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/833"
+                    }
+                  },
+                  {
+                    "threshold": 934,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/834"
+                    }
+                  },
+                  {
+                    "threshold": 935,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/835"
+                    }
+                  },
+                  {
+                    "threshold": 1000,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1000"
+                    }
+                  },
+                  {
+                    "threshold": 1001,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1001"
+                    }
+                  },
+                  {
+                    "threshold": 1002,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1002"
+                    }
+                  },
+                  {
+                    "threshold": 1003,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1003"
+                    }
+                  },
+                  {
+                    "threshold": 1004,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/804"
+                    }
+                  },
+                  {
+                    "threshold": 1005,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/805"
+                    }
+                  },
+                  {
+                    "threshold": 1006,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/806"
+                    }
+                  },
+                  {
+                    "threshold": 1007,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/807"
+                    }
+                  },
+                  {
+                    "threshold": 1008,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/808"
+                    }
+                  },
+                  {
+                    "threshold": 1009,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/809"
+                    }
+                  },
+                  {
+                    "threshold": 1010,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/810"
+                    }
+                  },
+                  {
+                    "threshold": 1011,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/811"
+                    }
+                  },
+                  {
+                    "threshold": 1012,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/812"
+                    }
+                  },
+                  {
+                    "threshold": 1013,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/813"
+                    }
+                  },
+                  {
+                    "threshold": 1014,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/814"
+                    }
+                  },
+                  {
+                    "threshold": 1015,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/815"
+                    }
+                  },
+                  {
+                    "threshold": 1016,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/816"
+                    }
+                  },
+                  {
+                    "threshold": 1017,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/817"
+                    }
+                  },
+                  {
+                    "threshold": 1018,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/818"
+                    }
+                  },
+                  {
+                    "threshold": 1019,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/819"
+                    }
+                  },
+                  {
+                    "threshold": 1020,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/820"
+                    }
+                  },
+                  {
+                    "threshold": 1021,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/821"
+                    }
+                  },
+                  {
+                    "threshold": 1022,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/822"
+                    }
+                  },
+                  {
+                    "threshold": 1023,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1023"
+                    }
+                  },
+                  {
+                    "threshold": 1024,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1024"
+                    }
+                  },
+                  {
+                    "threshold": 1025,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1025"
+                    }
+                  },
+                  {
+                    "threshold": 1026,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1026"
+                    }
+                  },
+                  {
+                    "threshold": 1027,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1027"
+                    }
+                  },
+                  {
+                    "threshold": 1028,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1028"
+                    }
+                  },
+                  {
+                    "threshold": 1029,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1029"
+                    }
+                  },
+                  {
+                    "threshold": 1030,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1030"
+                    }
+                  },
+                  {
+                    "threshold": 1031,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1031"
+                    }
+                  },
+                  {
+                    "threshold": 1032,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1032"
+                    }
+                  },
+                  {
+                    "threshold": 1033,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1033"
+                    }
+                  },
+                  {
+                    "threshold": 1034,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1034"
+                    }
+                  },
+                  {
+                    "threshold": 1035,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1035"
+                    }
+                  },
+                  {
+                    "threshold": 1100,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1000"
+                    }
+                  },
+                  {
+                    "threshold": 1101,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1001"
+                    }
+                  },
+                  {
+                    "threshold": 1102,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1002"
+                    }
+                  },
+                  {
+                    "threshold": 1103,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1003"
+                    }
+                  },
+                  {
+                    "threshold": 1104,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/804"
+                    }
+                  },
+                  {
+                    "threshold": 1105,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/805"
+                    }
+                  },
+                  {
+                    "threshold": 1106,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/806"
+                    }
+                  },
+                  {
+                    "threshold": 1107,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/807"
+                    }
+                  },
+                  {
+                    "threshold": 1108,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/808"
+                    }
+                  },
+                  {
+                    "threshold": 1109,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/809"
+                    }
+                  },
+                  {
+                    "threshold": 1110,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/810"
+                    }
+                  },
+                  {
+                    "threshold": 1111,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/811"
+                    }
+                  },
+                  {
+                    "threshold": 1112,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/812"
+                    }
+                  },
+                  {
+                    "threshold": 1113,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/813"
+                    }
+                  },
+                  {
+                    "threshold": 1114,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/814"
+                    }
+                  },
+                  {
+                    "threshold": 1115,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/915"
+                    }
+                  },
+                  {
+                    "threshold": 1116,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/916"
+                    }
+                  },
+                  {
+                    "threshold": 1117,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/917"
+                    }
+                  },
+                  {
+                    "threshold": 1118,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/918"
+                    }
+                  },
+                  {
+                    "threshold": 1119,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/919"
+                    }
+                  },
+                  {
+                    "threshold": 1120,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/920"
+                    }
+                  },
+                  {
+                    "threshold": 1121,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/921"
+                    }
+                  },
+                  {
+                    "threshold": 1122,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/922"
+                    }
+                  },
+                  {
+                    "threshold": 1123,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1023"
+                    }
+                  },
+                  {
+                    "threshold": 1124,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1024"
+                    }
+                  },
+                  {
+                    "threshold": 1125,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1025"
+                    }
+                  },
+                  {
+                    "threshold": 1126,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1026"
+                    }
+                  },
+                  {
+                    "threshold": 1127,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1027"
+                    }
+                  },
+                  {
+                    "threshold": 1128,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1028"
+                    }
+                  },
+                  {
+                    "threshold": 1129,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1029"
+                    }
+                  },
+                  {
+                    "threshold": 1130,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1030"
+                    }
+                  },
+                  {
+                    "threshold": 1131,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1031"
+                    }
+                  },
+                  {
+                    "threshold": 1132,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1032"
+                    }
+                  },
+                  {
+                    "threshold": 1133,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1033"
+                    }
+                  },
+                  {
+                    "threshold": 1134,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1034"
+                    }
+                  },
+                  {
+                    "threshold": 1135,
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double_crossbow/1035"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double_crossbow/0"
+                }
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:custom_model_data",
+            "index": 0,
+            "entries": [
+              {
+                "threshold": 0,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/0"
+                }
+              },
+              {
+                "threshold": 1,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1"
+                }
+              },
+              {
+                "threshold": 2,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/2"
+                }
+              },
+              {
+                "threshold": 3,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/3"
+                }
+              },
+              {
+                "threshold": 4,
+                "model": {
+                  "type": "minecraft:composite",
+                  "models": [
+                    {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double/4"
+                    },
+                    {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "firstperson_righthand",
+                            "firstperson_lefthand",
+                            "thirdperson_righthand",
+                            "thirdperson_lefthand"
+                          ],
+                          "model": {
+                            "type": "minecraft:range_dispatch",
+                            "property": "minecraft:custom_model_data",
+                            "index": 1,
+                            "entries": [
+                              {
+                                "threshold": 0,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/double/flash_4_diagonal",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "threshold": 1,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/double/flash_4_cross",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "fallback": {
+                              "type": "minecraft:empty"
+                            }
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "threshold": 5,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/5"
+                }
+              },
+              {
+                "threshold": 6,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/6"
+                }
+              },
+              {
+                "threshold": 7,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/7"
+                }
+              },
+              {
+                "threshold": 8,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/8"
+                }
+              },
+              {
+                "threshold": 9,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/9"
+                }
+              },
+              {
+                "threshold": 10,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/10"
+                }
+              },
+              {
+                "threshold": 11,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/11"
+                }
+              },
+              {
+                "threshold": 12,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/12"
+                }
+              },
+              {
+                "threshold": 13,
+                "model": {
+                  "type": "minecraft:composite",
+                  "models": [
+                    {
+                      "type": "minecraft:model",
+                      "model": "firearms:item/double/13"
+                    },
+                    {
+                      "type": "minecraft:select",
+                      "property": "minecraft:display_context",
+                      "cases": [
+                        {
+                          "when": [
+                            "firstperson_righthand",
+                            "firstperson_lefthand",
+                            "thirdperson_righthand",
+                            "thirdperson_lefthand"
+                          ],
+                          "model": {
+                            "type": "minecraft:range_dispatch",
+                            "property": "minecraft:custom_model_data",
+                            "index": 1,
+                            "entries": [
+                              {
+                                "threshold": 0,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/double/flash_13_diagonal",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "threshold": 1,
+                                "model": {
+                                  "type": "minecraft:model",
+                                  "model": "firearms:item/double/flash_13_cross",
+                                  "tints": [
+                                    {
+                                      "type": "minecraft:constant",
+                                      "value": -132613
+                                    }
+                                  ]
+                                }
+                              }
+                            ],
+                            "fallback": {
+                              "type": "minecraft:empty"
+                            }
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "threshold": 14,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/14"
+                }
+              },
+              {
+                "threshold": 15,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/15"
+                }
+              },
+              {
+                "threshold": 16,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/16"
+                }
+              },
+              {
+                "threshold": 17,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/17"
+                }
+              },
+              {
+                "threshold": 18,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/18"
+                }
+              },
+              {
+                "threshold": 19,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/19"
+                }
+              },
+              {
+                "threshold": 20,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/20"
+                }
+              },
+              {
+                "threshold": 21,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/21"
+                }
+              },
+              {
+                "threshold": 22,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/22"
+                }
+              },
+              {
+                "threshold": 23,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/23"
+                }
+              },
+              {
+                "threshold": 24,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/24"
+                }
+              },
+              {
+                "threshold": 25,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/25"
+                }
+              },
+              {
+                "threshold": 26,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/26"
+                }
+              },
+              {
+                "threshold": 27,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/27"
+                }
+              },
+              {
+                "threshold": 28,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/28"
+                }
+              },
+              {
+                "threshold": 29,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/29"
+                }
+              },
+              {
+                "threshold": 30,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/30"
+                }
+              },
+              {
+                "threshold": 31,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/31"
+                }
+              },
+              {
+                "threshold": 32,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/32"
+                }
+              },
+              {
+                "threshold": 33,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/33"
+                }
+              },
+              {
+                "threshold": 34,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/34"
+                }
+              },
+              {
+                "threshold": 35,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/35"
+                }
+              },
+              {
+                "threshold": 80,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_80_pose"
+                }
+              },
+              {
+                "threshold": 81,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_81_pose"
+                }
+              },
+              {
+                "threshold": 82,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_82_pose"
+                }
+              },
+              {
+                "threshold": 83,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_83_pose"
+                }
+              },
+              {
+                "threshold": 84,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_84_pose"
+                }
+              },
+              {
+                "threshold": 85,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_85_pose"
+                }
+              },
+              {
+                "threshold": 86,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_86_pose"
+                }
+              },
+              {
+                "threshold": 87,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_87_pose"
+                }
+              },
+              {
+                "threshold": 88,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/draw_88_pose"
+                }
+              },
+              {
+                "threshold": 120,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/120"
+                }
+              },
+              {
+                "threshold": 121,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/121"
+                }
+              },
+              {
+                "threshold": 122,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/122"
+                }
+              },
+              {
+                "threshold": 123,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/123"
+                }
+              },
+              {
+                "threshold": 124,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/124"
+                }
+              },
+              {
+                "threshold": 125,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/125"
+                }
+              },
+              {
+                "threshold": 800,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/800"
+                }
+              },
+              {
+                "threshold": 801,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/801"
+                }
+              },
+              {
+                "threshold": 802,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/802"
+                }
+              },
+              {
+                "threshold": 803,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/803"
+                }
+              },
+              {
+                "threshold": 804,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/804"
+                }
+              },
+              {
+                "threshold": 805,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/805"
+                }
+              },
+              {
+                "threshold": 806,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/806"
+                }
+              },
+              {
+                "threshold": 807,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/807"
+                }
+              },
+              {
+                "threshold": 808,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/808"
+                }
+              },
+              {
+                "threshold": 809,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/809"
+                }
+              },
+              {
+                "threshold": 810,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/810"
+                }
+              },
+              {
+                "threshold": 811,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/811"
+                }
+              },
+              {
+                "threshold": 812,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 813,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 814,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 815,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/815"
+                }
+              },
+              {
+                "threshold": 816,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/816"
+                }
+              },
+              {
+                "threshold": 817,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/817"
+                }
+              },
+              {
+                "threshold": 818,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/818"
+                }
+              },
+              {
+                "threshold": 819,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/819"
+                }
+              },
+              {
+                "threshold": 820,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/820"
+                }
+              },
+              {
+                "threshold": 821,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/821"
+                }
+              },
+              {
+                "threshold": 822,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/822"
+                }
+              },
+              {
+                "threshold": 823,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/823"
+                }
+              },
+              {
+                "threshold": 824,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/824"
+                }
+              },
+              {
+                "threshold": 825,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/825"
+                }
+              },
+              {
+                "threshold": 826,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/826"
+                }
+              },
+              {
+                "threshold": 827,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/827"
+                }
+              },
+              {
+                "threshold": 828,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/828"
+                }
+              },
+              {
+                "threshold": 829,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/829"
+                }
+              },
+              {
+                "threshold": 830,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/830"
+                }
+              },
+              {
+                "threshold": 831,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/831"
+                }
+              },
+              {
+                "threshold": 832,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/832"
+                }
+              },
+              {
+                "threshold": 833,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/833"
+                }
+              },
+              {
+                "threshold": 834,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/834"
+                }
+              },
+              {
+                "threshold": 835,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/835"
+                }
+              },
+              {
+                "threshold": 900,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/800"
+                }
+              },
+              {
+                "threshold": 901,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/801"
+                }
+              },
+              {
+                "threshold": 902,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/802"
+                }
+              },
+              {
+                "threshold": 903,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/803"
+                }
+              },
+              {
+                "threshold": 904,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/804"
+                }
+              },
+              {
+                "threshold": 905,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/805"
+                }
+              },
+              {
+                "threshold": 906,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/806"
+                }
+              },
+              {
+                "threshold": 907,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/807"
+                }
+              },
+              {
+                "threshold": 908,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/808"
+                }
+              },
+              {
+                "threshold": 909,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/809"
+                }
+              },
+              {
+                "threshold": 910,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/810"
+                }
+              },
+              {
+                "threshold": 911,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/811"
+                }
+              },
+              {
+                "threshold": 912,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 913,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 914,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 915,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/915"
+                }
+              },
+              {
+                "threshold": 916,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/916"
+                }
+              },
+              {
+                "threshold": 917,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/917"
+                }
+              },
+              {
+                "threshold": 918,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/918"
+                }
+              },
+              {
+                "threshold": 919,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/919"
+                }
+              },
+              {
+                "threshold": 920,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/920"
+                }
+              },
+              {
+                "threshold": 921,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/921"
+                }
+              },
+              {
+                "threshold": 922,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/922"
+                }
+              },
+              {
+                "threshold": 923,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/823"
+                }
+              },
+              {
+                "threshold": 924,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/824"
+                }
+              },
+              {
+                "threshold": 925,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/825"
+                }
+              },
+              {
+                "threshold": 926,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/826"
+                }
+              },
+              {
+                "threshold": 927,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/827"
+                }
+              },
+              {
+                "threshold": 928,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/828"
+                }
+              },
+              {
+                "threshold": 929,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/829"
+                }
+              },
+              {
+                "threshold": 930,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/830"
+                }
+              },
+              {
+                "threshold": 931,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/831"
+                }
+              },
+              {
+                "threshold": 932,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/832"
+                }
+              },
+              {
+                "threshold": 933,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/833"
+                }
+              },
+              {
+                "threshold": 934,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/834"
+                }
+              },
+              {
+                "threshold": 935,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/835"
+                }
+              },
+              {
+                "threshold": 1000,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1000"
+                }
+              },
+              {
+                "threshold": 1001,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1001"
+                }
+              },
+              {
+                "threshold": 1002,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1002"
+                }
+              },
+              {
+                "threshold": 1003,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1003"
+                }
+              },
+              {
+                "threshold": 1004,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/804"
+                }
+              },
+              {
+                "threshold": 1005,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/805"
+                }
+              },
+              {
+                "threshold": 1006,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/806"
+                }
+              },
+              {
+                "threshold": 1007,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/807"
+                }
+              },
+              {
+                "threshold": 1008,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/808"
+                }
+              },
+              {
+                "threshold": 1009,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/809"
+                }
+              },
+              {
+                "threshold": 1010,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/810"
+                }
+              },
+              {
+                "threshold": 1011,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/811"
+                }
+              },
+              {
+                "threshold": 1012,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1013,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1014,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1015,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/815"
+                }
+              },
+              {
+                "threshold": 1016,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/816"
+                }
+              },
+              {
+                "threshold": 1017,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/817"
+                }
+              },
+              {
+                "threshold": 1018,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/818"
+                }
+              },
+              {
+                "threshold": 1019,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/819"
+                }
+              },
+              {
+                "threshold": 1020,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/820"
+                }
+              },
+              {
+                "threshold": 1021,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/821"
+                }
+              },
+              {
+                "threshold": 1022,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/822"
+                }
+              },
+              {
+                "threshold": 1023,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1023"
+                }
+              },
+              {
+                "threshold": 1024,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1024"
+                }
+              },
+              {
+                "threshold": 1025,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1025"
+                }
+              },
+              {
+                "threshold": 1026,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1026"
+                }
+              },
+              {
+                "threshold": 1027,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1027"
+                }
+              },
+              {
+                "threshold": 1028,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1028"
+                }
+              },
+              {
+                "threshold": 1029,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1029"
+                }
+              },
+              {
+                "threshold": 1030,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1030"
+                }
+              },
+              {
+                "threshold": 1031,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1031"
+                }
+              },
+              {
+                "threshold": 1032,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1032"
+                }
+              },
+              {
+                "threshold": 1033,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1033"
+                }
+              },
+              {
+                "threshold": 1034,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1034"
+                }
+              },
+              {
+                "threshold": 1035,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1035"
+                }
+              },
+              {
+                "threshold": 1100,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1000"
+                }
+              },
+              {
+                "threshold": 1101,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1001"
+                }
+              },
+              {
+                "threshold": 1102,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1002"
+                }
+              },
+              {
+                "threshold": 1103,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1003"
+                }
+              },
+              {
+                "threshold": 1104,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/804"
+                }
+              },
+              {
+                "threshold": 1105,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/805"
+                }
+              },
+              {
+                "threshold": 1106,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/806"
+                }
+              },
+              {
+                "threshold": 1107,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/807"
+                }
+              },
+              {
+                "threshold": 1108,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/808"
+                }
+              },
+              {
+                "threshold": 1109,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/809"
+                }
+              },
+              {
+                "threshold": 1110,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/810"
+                }
+              },
+              {
+                "threshold": 1111,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/811"
+                }
+              },
+              {
+                "threshold": 1112,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1113,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1114,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/812"
+                }
+              },
+              {
+                "threshold": 1115,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/915"
+                }
+              },
+              {
+                "threshold": 1116,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/916"
+                }
+              },
+              {
+                "threshold": 1117,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/917"
+                }
+              },
+              {
+                "threshold": 1118,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/918"
+                }
+              },
+              {
+                "threshold": 1119,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/919"
+                }
+              },
+              {
+                "threshold": 1120,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/920"
+                }
+              },
+              {
+                "threshold": 1121,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/921"
+                }
+              },
+              {
+                "threshold": 1122,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/922"
+                }
+              },
+              {
+                "threshold": 1123,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1023"
+                }
+              },
+              {
+                "threshold": 1124,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1024"
+                }
+              },
+              {
+                "threshold": 1125,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1025"
+                }
+              },
+              {
+                "threshold": 1126,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1026"
+                }
+              },
+              {
+                "threshold": 1127,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1027"
+                }
+              },
+              {
+                "threshold": 1128,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1028"
+                }
+              },
+              {
+                "threshold": 1129,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1029"
+                }
+              },
+              {
+                "threshold": 1130,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1030"
+                }
+              },
+              {
+                "threshold": 1131,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1031"
+                }
+              },
+              {
+                "threshold": 1132,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1032"
+                }
+              },
+              {
+                "threshold": 1133,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1033"
+                }
+              },
+              {
+                "threshold": 1134,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1034"
+                }
+              },
+              {
+                "threshold": 1135,
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "firearms:item/double/1035"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "firearms:item/double/0"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "entries": [
+        {
+          "threshold": 0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/0"
+          }
+        },
+        {
+          "threshold": 1,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1"
+          }
+        },
+        {
+          "threshold": 2,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/2"
+          }
+        },
+        {
+          "threshold": 3,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/3"
+          }
+        },
+        {
+          "threshold": 4,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "firearms:item/double_crossbow/4"
+              },
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "firstperson_righthand",
+                      "firstperson_lefthand",
+                      "thirdperson_righthand",
+                      "thirdperson_lefthand"
+                    ],
+                    "model": {
+                      "type": "minecraft:range_dispatch",
+                      "property": "minecraft:custom_model_data",
+                      "index": 1,
+                      "entries": [
+                        {
+                          "threshold": 0,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/double_crossbow/flash_4_diagonal",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "threshold": 1,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/double_crossbow/flash_4_cross",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:empty"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 5,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/5"
+          }
+        },
+        {
+          "threshold": 6,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/6"
+          }
+        },
+        {
+          "threshold": 7,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/7"
+          }
+        },
+        {
+          "threshold": 8,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/8"
+          }
+        },
+        {
+          "threshold": 9,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/9"
+          }
+        },
+        {
+          "threshold": 10,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/10"
+          }
+        },
+        {
+          "threshold": 11,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/11"
+          }
+        },
+        {
+          "threshold": 12,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/12"
+          }
+        },
+        {
+          "threshold": 13,
+          "model": {
+            "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "firearms:item/double_crossbow/13"
+              },
+              {
+                "type": "minecraft:select",
+                "property": "minecraft:display_context",
+                "cases": [
+                  {
+                    "when": [
+                      "firstperson_righthand",
+                      "firstperson_lefthand",
+                      "thirdperson_righthand",
+                      "thirdperson_lefthand"
+                    ],
+                    "model": {
+                      "type": "minecraft:range_dispatch",
+                      "property": "minecraft:custom_model_data",
+                      "index": 1,
+                      "entries": [
+                        {
+                          "threshold": 0,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/double_crossbow/flash_13_diagonal",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "threshold": 1,
+                          "model": {
+                            "type": "minecraft:model",
+                            "model": "firearms:item/double_crossbow/flash_13_cross",
+                            "tints": [
+                              {
+                                "type": "minecraft:constant",
+                                "value": -132613
+                              }
+                            ]
+                          }
+                        }
+                      ],
+                      "fallback": {
+                        "type": "minecraft:empty"
+                      }
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:empty"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "threshold": 14,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/14"
+          }
+        },
+        {
+          "threshold": 15,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/15"
+          }
+        },
+        {
+          "threshold": 16,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/16"
+          }
+        },
+        {
+          "threshold": 17,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/17"
+          }
+        },
+        {
+          "threshold": 18,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/18"
+          }
+        },
+        {
+          "threshold": 19,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/19"
+          }
+        },
+        {
+          "threshold": 20,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/20"
+          }
+        },
+        {
+          "threshold": 21,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/21"
+          }
+        },
+        {
+          "threshold": 22,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/22"
+          }
+        },
+        {
+          "threshold": 23,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/23"
+          }
+        },
+        {
+          "threshold": 24,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/24"
+          }
+        },
+        {
+          "threshold": 25,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/25"
+          }
+        },
+        {
+          "threshold": 26,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/26"
+          }
+        },
+        {
+          "threshold": 27,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/27"
+          }
+        },
+        {
+          "threshold": 28,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/28"
+          }
+        },
+        {
+          "threshold": 29,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/29"
+          }
+        },
+        {
+          "threshold": 30,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/30"
+          }
+        },
+        {
+          "threshold": 31,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/31"
+          }
+        },
+        {
+          "threshold": 32,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/32"
+          }
+        },
+        {
+          "threshold": 33,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/33"
+          }
+        },
+        {
+          "threshold": 34,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/34"
+          }
+        },
+        {
+          "threshold": 35,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/35"
+          }
+        },
+        {
+          "threshold": 80,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/0"
+          }
+        },
+        {
+          "threshold": 120,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/120"
+          }
+        },
+        {
+          "threshold": 121,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/121"
+          }
+        },
+        {
+          "threshold": 122,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/122"
+          }
+        },
+        {
+          "threshold": 123,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/123"
+          }
+        },
+        {
+          "threshold": 124,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/124"
+          }
+        },
+        {
+          "threshold": 125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/125"
+          }
+        },
+        {
+          "threshold": 800,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/800"
+          }
+        },
+        {
+          "threshold": 801,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/801"
+          }
+        },
+        {
+          "threshold": 802,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/802"
+          }
+        },
+        {
+          "threshold": 803,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/803"
+          }
+        },
+        {
+          "threshold": 804,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/804"
+          }
+        },
+        {
+          "threshold": 805,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/805"
+          }
+        },
+        {
+          "threshold": 806,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/806"
+          }
+        },
+        {
+          "threshold": 807,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/807"
+          }
+        },
+        {
+          "threshold": 808,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/808"
+          }
+        },
+        {
+          "threshold": 809,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/809"
+          }
+        },
+        {
+          "threshold": 810,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/810"
+          }
+        },
+        {
+          "threshold": 811,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/811"
+          }
+        },
+        {
+          "threshold": 812,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/812"
+          }
+        },
+        {
+          "threshold": 813,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/813"
+          }
+        },
+        {
+          "threshold": 814,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/814"
+          }
+        },
+        {
+          "threshold": 815,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/815"
+          }
+        },
+        {
+          "threshold": 816,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/816"
+          }
+        },
+        {
+          "threshold": 817,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/817"
+          }
+        },
+        {
+          "threshold": 818,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/818"
+          }
+        },
+        {
+          "threshold": 819,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/819"
+          }
+        },
+        {
+          "threshold": 820,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/820"
+          }
+        },
+        {
+          "threshold": 821,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/821"
+          }
+        },
+        {
+          "threshold": 822,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/822"
+          }
+        },
+        {
+          "threshold": 823,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/823"
+          }
+        },
+        {
+          "threshold": 824,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/824"
+          }
+        },
+        {
+          "threshold": 825,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/825"
+          }
+        },
+        {
+          "threshold": 826,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/826"
+          }
+        },
+        {
+          "threshold": 827,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/827"
+          }
+        },
+        {
+          "threshold": 828,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/828"
+          }
+        },
+        {
+          "threshold": 829,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/829"
+          }
+        },
+        {
+          "threshold": 830,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/830"
+          }
+        },
+        {
+          "threshold": 831,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/831"
+          }
+        },
+        {
+          "threshold": 832,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/832"
+          }
+        },
+        {
+          "threshold": 833,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/833"
+          }
+        },
+        {
+          "threshold": 834,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/834"
+          }
+        },
+        {
+          "threshold": 835,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/835"
+          }
+        },
+        {
+          "threshold": 900,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/800"
+          }
+        },
+        {
+          "threshold": 901,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/801"
+          }
+        },
+        {
+          "threshold": 902,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/802"
+          }
+        },
+        {
+          "threshold": 903,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/803"
+          }
+        },
+        {
+          "threshold": 904,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/804"
+          }
+        },
+        {
+          "threshold": 905,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/805"
+          }
+        },
+        {
+          "threshold": 906,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/806"
+          }
+        },
+        {
+          "threshold": 907,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/807"
+          }
+        },
+        {
+          "threshold": 908,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/808"
+          }
+        },
+        {
+          "threshold": 909,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/809"
+          }
+        },
+        {
+          "threshold": 910,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/810"
+          }
+        },
+        {
+          "threshold": 911,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/811"
+          }
+        },
+        {
+          "threshold": 912,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/812"
+          }
+        },
+        {
+          "threshold": 913,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/813"
+          }
+        },
+        {
+          "threshold": 914,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/814"
+          }
+        },
+        {
+          "threshold": 915,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/915"
+          }
+        },
+        {
+          "threshold": 916,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/916"
+          }
+        },
+        {
+          "threshold": 917,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/917"
+          }
+        },
+        {
+          "threshold": 918,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/918"
+          }
+        },
+        {
+          "threshold": 919,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/919"
+          }
+        },
+        {
+          "threshold": 920,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/920"
+          }
+        },
+        {
+          "threshold": 921,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/921"
+          }
+        },
+        {
+          "threshold": 922,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/922"
+          }
+        },
+        {
+          "threshold": 923,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/823"
+          }
+        },
+        {
+          "threshold": 924,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/824"
+          }
+        },
+        {
+          "threshold": 925,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/825"
+          }
+        },
+        {
+          "threshold": 926,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/826"
+          }
+        },
+        {
+          "threshold": 927,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/827"
+          }
+        },
+        {
+          "threshold": 928,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/828"
+          }
+        },
+        {
+          "threshold": 929,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/829"
+          }
+        },
+        {
+          "threshold": 930,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/830"
+          }
+        },
+        {
+          "threshold": 931,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/831"
+          }
+        },
+        {
+          "threshold": 932,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/832"
+          }
+        },
+        {
+          "threshold": 933,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/833"
+          }
+        },
+        {
+          "threshold": 934,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/834"
+          }
+        },
+        {
+          "threshold": 935,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/835"
+          }
+        },
+        {
+          "threshold": 1000,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1000"
+          }
+        },
+        {
+          "threshold": 1001,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1001"
+          }
+        },
+        {
+          "threshold": 1002,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1002"
+          }
+        },
+        {
+          "threshold": 1003,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1003"
+          }
+        },
+        {
+          "threshold": 1004,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/804"
+          }
+        },
+        {
+          "threshold": 1005,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/805"
+          }
+        },
+        {
+          "threshold": 1006,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/806"
+          }
+        },
+        {
+          "threshold": 1007,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/807"
+          }
+        },
+        {
+          "threshold": 1008,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/808"
+          }
+        },
+        {
+          "threshold": 1009,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/809"
+          }
+        },
+        {
+          "threshold": 1010,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/810"
+          }
+        },
+        {
+          "threshold": 1011,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/811"
+          }
+        },
+        {
+          "threshold": 1012,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/812"
+          }
+        },
+        {
+          "threshold": 1013,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/813"
+          }
+        },
+        {
+          "threshold": 1014,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/814"
+          }
+        },
+        {
+          "threshold": 1015,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/815"
+          }
+        },
+        {
+          "threshold": 1016,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/816"
+          }
+        },
+        {
+          "threshold": 1017,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/817"
+          }
+        },
+        {
+          "threshold": 1018,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/818"
+          }
+        },
+        {
+          "threshold": 1019,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/819"
+          }
+        },
+        {
+          "threshold": 1020,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/820"
+          }
+        },
+        {
+          "threshold": 1021,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/821"
+          }
+        },
+        {
+          "threshold": 1022,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/822"
+          }
+        },
+        {
+          "threshold": 1023,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1023"
+          }
+        },
+        {
+          "threshold": 1024,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1024"
+          }
+        },
+        {
+          "threshold": 1025,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1025"
+          }
+        },
+        {
+          "threshold": 1026,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1026"
+          }
+        },
+        {
+          "threshold": 1027,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1027"
+          }
+        },
+        {
+          "threshold": 1028,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1028"
+          }
+        },
+        {
+          "threshold": 1029,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1029"
+          }
+        },
+        {
+          "threshold": 1030,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1030"
+          }
+        },
+        {
+          "threshold": 1031,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1031"
+          }
+        },
+        {
+          "threshold": 1032,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1032"
+          }
+        },
+        {
+          "threshold": 1033,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1033"
+          }
+        },
+        {
+          "threshold": 1034,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1034"
+          }
+        },
+        {
+          "threshold": 1035,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1035"
+          }
+        },
+        {
+          "threshold": 1100,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1000"
+          }
+        },
+        {
+          "threshold": 1101,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1001"
+          }
+        },
+        {
+          "threshold": 1102,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1002"
+          }
+        },
+        {
+          "threshold": 1103,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1003"
+          }
+        },
+        {
+          "threshold": 1104,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/804"
+          }
+        },
+        {
+          "threshold": 1105,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/805"
+          }
+        },
+        {
+          "threshold": 1106,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/806"
+          }
+        },
+        {
+          "threshold": 1107,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/807"
+          }
+        },
+        {
+          "threshold": 1108,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/808"
+          }
+        },
+        {
+          "threshold": 1109,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/809"
+          }
+        },
+        {
+          "threshold": 1110,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/810"
+          }
+        },
+        {
+          "threshold": 1111,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/811"
+          }
+        },
+        {
+          "threshold": 1112,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/812"
+          }
+        },
+        {
+          "threshold": 1113,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/813"
+          }
+        },
+        {
+          "threshold": 1114,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/814"
+          }
+        },
+        {
+          "threshold": 1115,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/915"
+          }
+        },
+        {
+          "threshold": 1116,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/916"
+          }
+        },
+        {
+          "threshold": 1117,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/917"
+          }
+        },
+        {
+          "threshold": 1118,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/918"
+          }
+        },
+        {
+          "threshold": 1119,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/919"
+          }
+        },
+        {
+          "threshold": 1120,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/920"
+          }
+        },
+        {
+          "threshold": 1121,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/921"
+          }
+        },
+        {
+          "threshold": 1122,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/922"
+          }
+        },
+        {
+          "threshold": 1123,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1023"
+          }
+        },
+        {
+          "threshold": 1124,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1024"
+          }
+        },
+        {
+          "threshold": 1125,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1025"
+          }
+        },
+        {
+          "threshold": 1126,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1026"
+          }
+        },
+        {
+          "threshold": 1127,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1027"
+          }
+        },
+        {
+          "threshold": 1128,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1028"
+          }
+        },
+        {
+          "threshold": 1129,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1029"
+          }
+        },
+        {
+          "threshold": 1130,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1030"
+          }
+        },
+        {
+          "threshold": 1131,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1031"
+          }
+        },
+        {
+          "threshold": 1132,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1032"
+          }
+        },
+        {
+          "threshold": 1133,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1033"
+          }
+        },
+        {
+          "threshold": 1134,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1034"
+          }
+        },
+        {
+          "threshold": 1135,
+          "model": {
+            "type": "minecraft:model",
+            "model": "firearms:item/double_crossbow/1035"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "firearms:item/double_crossbow/0"
+      }
+    }
+  },
+  "swap_animation_scale": 0
+}

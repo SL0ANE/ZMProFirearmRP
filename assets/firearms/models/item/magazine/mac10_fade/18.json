@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/mac10",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/mac10_fade/18",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/mac10"
+  }
+}

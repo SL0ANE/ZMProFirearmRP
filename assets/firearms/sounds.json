@@ -1,0 +1,7947 @@
+{
+  "cs2_main/physics/flesh/flesh_impact_bullet1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/physics/flesh/flesh_impact_bullet1"
+      }
+    ]
+  },
+  "cs2_main/player/headshot_armor_e1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/headshot_armor_e1"
+      }
+    ]
+  },
+  "cs2_main/player/kill_doof_01": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/kill_doof_01"
+      }
+    ]
+  },
+  "cs2_main/player/player_damagebody_01": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/player_damagebody_01"
+      }
+    ]
+  },
+  "cs2_main/weapons/ak47/ak47_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/awp/awp_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/awp/zoom": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/zoom"
+      }
+    ]
+  },
+  "cs2_main/weapons/deagle/de_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/famas/famas_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/flashbang/explosion_ring": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/flashbang/explosion_ring"
+      }
+    ]
+  },
+  "cs2_main/weapons/flashbang/flashbang_throw_03": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/flashbang/flashbang_throw_03"
+      }
+    ]
+  },
+  "cs2_main/weapons/flashbang/pinpull": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/flashbang/pinpull"
+      }
+    ]
+  },
+  "cs2_main/weapons/glock18/glock_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/hegrenade/grenade_throw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/hegrenade/grenade_throw"
+      }
+    ]
+  },
+  "cs2_main/weapons/hegrenade/hegrenade_distant_detonate_02": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/hegrenade/hegrenade_distant_detonate_02"
+      }
+    ]
+  },
+  "cs2_main/weapons/hegrenade/pinpull": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/hegrenade/pinpull"
+      }
+    ]
+  },
+  "cs2_main/weapons/lowammo_01": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/lowammo_01"
+      }
+    ]
+  },
+  "cs2_main/weapons/m4a1/m4a1_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/mac10/mac10_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/movement1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/movement1"
+      }
+    ]
+  },
+  "cs2_main/weapons/movement2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/movement2"
+      }
+    ]
+  },
+  "cs2_main/weapons/movement3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/movement3"
+      }
+    ]
+  },
+  "cs2_main/weapons/nova/nova_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/p250/p250_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/p90/p90_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/revolver/revolver_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/revolver/revolver_hammer": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_hammer"
+      }
+    ]
+  },
+  "cs2_main/weapons/revolver/revolver_prepare": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare"
+      }
+    ]
+  },
+  "cs2_main/weapons/sawedoff/sawedoff_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_draw"
+      }
+    ]
+  },
+  "cs2_main/weapons/smokegrenade/can_01": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/smokegrenade/can_01"
+      }
+    ]
+  },
+  "cs2_main/weapons/smokegrenade/pinpull": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/smokegrenade/pinpull"
+      }
+    ]
+  },
+  "cs2_main/weapons/smokegrenade/smoke_grenade_throw_04": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/smokegrenade/smoke_grenade_throw_04"
+      }
+    ]
+  },
+  "cs2_main/weapons/usp/usp_draw": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_draw"
+      }
+    ]
+  },
+  "dm/end": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/ui/deathmatch_end",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "dm/respawn": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_respawn",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "dm/start": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/vo/agents/sas/radio.letsgo01",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "mix/ak47/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_04",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g1_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_04",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_04",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_04",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/ak47/single/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/ak47/ak47_04",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/boltforward/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/awp_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/zoom/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/zoom",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/zoom/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/zoom",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/awp/zoom/g6": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/zoom",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell2",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell3",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell1",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell2",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell3",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell1",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell2",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/brass/pl_shell/g5_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/player/pl_shell3",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle-1-distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle-1-distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle-1-distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle-1-distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/deagle/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/deagle/deagle_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/pistol/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_pistol",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/pistol/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_pistol",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/pistol/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_pistol",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/pistol/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_pistol",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/rifle/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_rifle",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/rifle/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_rifle",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/rifle/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_rifle",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/empty/rifle/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/clipempty_rifle",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_distant_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_distant_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_distant_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_distant_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_distant_01",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_mid/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g1_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_03",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_03",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_03",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/famas/single/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/famas/famas_03",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock18-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock18-1-distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock18-1-distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock18-1-distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/glock/single/g6": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/glock18/glock_02",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_03",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_03",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_03",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g5_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_03",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g6_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g6_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_02",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/distant/g6_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_us_distant_03",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_mid/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/m4a1/single/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10-1-distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10-1-distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10-1-distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10-1-distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g6_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_01",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/mac10/single/g6_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/mac10/mac10_02",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/distant/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova-1-distant",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova-1-distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova-1-distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_end/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_pump",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_pump",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_pump",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_mid/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/reload_start/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/nova/nova-1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/nova/nova-1",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/nova/nova-1",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/nova/nova-1",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/nova/single/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/nova/nova-1",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/distant/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_distant_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_distant_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_distant_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_distant_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_distant_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p250/single/g6": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p250/p250_01",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/distant/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90-1-distant",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90-1-distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/pull/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/pull/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g6_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_01",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/p90/single/g6_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/p90/p90_02",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver-1_distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver-1_distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver-1_distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/distant/g6": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver-1_distant",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/pull/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/pull/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_end/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_end/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_mid/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/revolver/single/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/distant/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff-1-distant",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/distant/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff-1-distant",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/distant/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff-1-distant",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/distant/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff-1-distant",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/pull/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/pull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/pull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_end/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_mid/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/reload_start/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g4": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g5": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/sawedoff/single/g6": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell2",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell3",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell1",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell2",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g5_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell3",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g6_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell1",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g6_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell2",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/shell/shotgun_shell/g6_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/fx/tink/shotgun_shell3",
+        "volume": 0.000244140625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_end/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_end/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_end/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_mid/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_mid/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_mid/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_start/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_start/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/reload_start/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g1_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g1_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g1_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g2_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g2_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g2_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g3_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g3_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g3_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g4_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g4_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g4_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g5_1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g5_2": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "mix/usp/single/g5_3": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/usp/usp_03",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/boltpull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/boltpull/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/boltpull/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/boltpull/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/boltpull/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f100/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f100",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f100/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f100",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f100/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f100",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f100/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f100",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f245/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f245",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f245/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f245",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f245/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f245",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_ak47/inspect_f245/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_inspect_f245",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltforward/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/boltforward/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/cliphit/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_cliphit",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_awp/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_addammo_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_addammo_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_addammo_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_addammo_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_addammo_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_deagle/slideforward/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_addammo",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_addammo",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_addammo",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_addammo",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_addammo",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/boltforward/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/cliphit/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_cliphit",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/cliphit/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_cliphit",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/cliphit/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_cliphit",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/cliphit/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_cliphit",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/cliphit/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_cliphit",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_famas/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/slideback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_glock/sliderelease/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_addammo_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_addammo_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_addammo_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_addammo_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_addammo_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/cliphit/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_cliphit",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_m4a1/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_addammo_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_addammo_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_addammo_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_addammo_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_addammo_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/boltforward/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clip/slide/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_mac10/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_addammo_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/slideback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p250/sliderelease/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/boltforward/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliphit/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliphit",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliphit/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliphit",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliphit/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliphit",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliphit/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliphit",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliphit/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliphit",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliprelease/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliprelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliprelease/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliprelease",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliprelease/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliprelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliprelease/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliprelease",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_p90/cliprelease/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_cliprelease",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/barrelroll/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_prepare",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/sideback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/sideback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/sideback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/sideback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/sideback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/siderelease/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/siderelease/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/siderelease/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_revolver/siderelease/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/addammo/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_addammo_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipin/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipout/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipout/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipout/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipout/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/clipout/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/slideback/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_slideback_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.25,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.0625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.015625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g4": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.00390625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "reload_cs2/weapon_usp/sliderelease/g5": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 0.0009765625,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_boltpull_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_addammo_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/ak47/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/ak47/ak47_04",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/boltback/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/boltforward/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/awp/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/awp/awp_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_slideforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/magazine_slide_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/de_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/deagle/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/deagle/deagle_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/famas/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/famas/famas_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/glock/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/glock/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/glock/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/glock/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/glock/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/glock18/glock_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/m4a1/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/m4a1/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/m4a1/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/m4a1/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/m4a1/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/m4a1/m4a1_silencer_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/mac10/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/mac10/mac10_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_mid/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_mid/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_mid/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_start/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_start/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/reload_start/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova_insertshell_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/nova/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/nova/nova-1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p250/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_slideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p250/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_sliderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p250/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p250/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p250/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p250/p250_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_boltforward",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/p90/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/p90/p90_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/revolver/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_sideback",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/revolver/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_siderelease",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/revolver/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipin",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/revolver/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver_clipout",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/revolver/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/revolver/revolver-1_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/pull/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_pump",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/reload_mid/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/reload_mid/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/reload_start/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/reload_start/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff_insertshell_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/sawedoff/single/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/sawedoff/sawedoff-1",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/reload_end/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_sliderelease_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/reload_mid/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipin_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/reload_start/g0": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_clipout_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/single/g0_1": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_01",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/single/g0_2": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_02",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "self/usp/single/g0_3": {
+    "sounds": [
+      {
+        "name": "firearms:cs2_main/weapons/usp/usp_03",
+        "volume": 1,
+        "attenuation_distance": 8192
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/awp/zoom": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/awp/zoom"
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/flashbang/flashbang_explode1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/flashbang/flashbang_explode1"
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/flashbang/flashbang_explode2_distant": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/flashbang/flashbang_explode2_distant"
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/flashbang/grenade_hit1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/flashbang/grenade_hit1"
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/hegrenade/he_bounce-1": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/hegrenade/he_bounce-1"
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/hegrenade/hegrenade_detonate_02": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/hegrenade/hegrenade_detonate_02",
+        "stream": true
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/hegrenade/hegrenade_detonate_03": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/hegrenade/hegrenade_detonate_03",
+        "stream": true
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/smokegrenade/sg_explode_distant": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/smokegrenade/sg_explode_distant",
+        "stream": true
+      }
+    ]
+  },
+  "spatial/cs2_main/weapons/smokegrenade/smoke_emit": {
+    "sounds": [
+      {
+        "name": "firearms:spatial/cs2_main/weapons/smokegrenade/smoke_emit",
+        "stream": true
+      }
+    ]
+  }
+}

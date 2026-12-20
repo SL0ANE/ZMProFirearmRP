@@ -1,0 +1,7 @@
+AWP scope textures extracted unchanged from the user's local Counter-Strike 2 installation.
+Source archive: game\csgo\pak01_dir.vpk
+Source resources: panorama/images/hud/scope/scope_circle_png.vtex_c, scope_lens_tga.vtex_c, scope_line_blur_tga.vtex_c
+Texture copyright belongs to Valve. These files are not covered by any CC0 notice in this pack.
+Extraction tool: Source 2 Viewer CLI.
+Minecraft effect: firearms:awp_scope. Hold sneak while holding AWP to scope.
+The post-processing shader magnifies the rendered scene 2.5 times and preserves a round mask at any aspect ratio.

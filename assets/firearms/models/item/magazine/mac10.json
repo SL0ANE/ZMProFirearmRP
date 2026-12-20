@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "skin": "firearms:item/mac10",
+    "particle": "#skin"
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        3.4999999999999996,
+        7
+      ],
+      "to": [
+        8.5,
+        12.5,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#skin",
+          "uv": [
+            4,
+            6,
+            4.5,
+            10.5
+          ]
+        },
+        "east": {
+          "texture": "#skin",
+          "uv": [
+            2,
+            3,
+            3,
+            7.5
+          ]
+        },
+        "south": {
+          "texture": "#skin",
+          "uv": [
+            4.5,
+            6,
+            5,
+            10.5
+          ]
+        },
+        "west": {
+          "texture": "#skin",
+          "uv": [
+            3,
+            3,
+            4,
+            7.5
+          ]
+        },
+        "up": {
+          "texture": "#skin",
+          "uv": [
+            9.5,
+            3,
+            9,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#skin",
+          "uv": [
+            3,
+            9,
+            2.5,
+            10
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+	"parent": "firearms:item/revolver_crossbow/0",
+	"ambientocclusion": false,
+	"textures": {
+		"flash": "firearms:item/flame/diagonal"
+	},
+	"elements": [
+		{
+			"from": [
+				4.0,
+				5.75,
+				-4.045
+			],
+			"to": [
+				12.0,
+				13.75,
+				-4.045
+			],
+			"light_emission": 15,
+			"faces": {
+				"north": {
+					"texture": "#flash",
+					"uv": [
+						0.0,
+						0.0,
+						8.0,
+						8.0
+					],
+					"tintindex": 0
+				},
+				"south": {
+					"texture": "#flash",
+					"uv": [
+						0.0,
+						8.0,
+						8.0,
+						16.0
+					],
+					"tintindex": 0
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,44 @@
+{
+  "providers": [
+    {
+      "type": "reference",
+      "id": "firearms:reticle"
+    },
+    {
+      "type": "space",
+      "advances": {
+        "": -17,
+        "": -12,
+        "": 5,
+        "": -11,
+        "": 6,
+        "": 7,
+        "": 6.5,
+        "": 4,
+        "": 3,
+        "": 3,
+        "": 2,
+        "": 2,
+        "": 3,
+        "": 2,
+        "": 1,
+        "": 1,
+        "": 1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/feedback.png",
+      "height": 16,
+      "ascent": 5,
+      "chars": [
+        "",
+        ""
+      ]
+    },
+    {
+      "type": "reference",
+      "id": "firearms:accuracy"
+    }
+  ]
+}

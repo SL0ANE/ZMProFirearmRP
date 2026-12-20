@@ -1,0 +1,288 @@
+{
+	"hand_animation_on_swap": false,
+	"swap_animation_scale": 0,
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:display_context",
+		"cases": [
+			{
+				"when": [
+					"firstperson_lefthand",
+					"firstperson_righthand",
+					"thirdperson_lefthand",
+					"thirdperson_righthand"
+				],
+				"model": {
+					"type": "minecraft:condition",
+					"property": "minecraft:using_item",
+					"on_true": {
+						"type": "minecraft:range_dispatch",
+						"property": "minecraft:use_duration",
+						"entries": [
+							{
+								"threshold": 0,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose1"
+								}
+							},
+							{
+								"threshold": 1,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose2"
+								}
+							},
+							{
+								"threshold": 2,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose3"
+								}
+							},
+							{
+								"threshold": 3,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose4"
+								}
+							},
+							{
+								"threshold": 4,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose5"
+								}
+							},
+							{
+								"threshold": 5,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose6"
+								}
+							},
+							{
+								"threshold": 6,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose7"
+								}
+							},
+							{
+								"threshold": 7,
+								"model": {
+									"type": "minecraft:model",
+									"model": "firearms:item/throw/he_alt_pose8"
+								}
+							},
+							{
+								"threshold": 8,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow1"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh1"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh1"
+									}
+								}
+							},
+							{
+								"threshold": 9,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow2"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh2"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh2"
+									}
+								}
+							},
+							{
+								"threshold": 10,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow3"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh3"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh3"
+									}
+								}
+							},
+							{
+								"threshold": 11,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow4"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh4"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh4"
+									}
+								}
+							},
+							{
+								"threshold": 12,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow5"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh5"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh5"
+									}
+								}
+							},
+							{
+								"threshold": 13,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow6"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh6"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh6"
+									}
+								}
+							},
+							{
+								"threshold": 14,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow7"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh7"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh7"
+									}
+								}
+							},
+							{
+								"threshold": 15,
+								"model": {
+									"type": "minecraft:condition",
+									"property": "minecraft:view_entity",
+									"on_true": {
+										"type": "minecraft:condition",
+										"property": "minecraft:keybind_down",
+										"keybind": "key.sneak",
+										"on_true": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_poselow8"
+										},
+										"on_false": {
+											"type": "minecraft:model",
+											"model": "firearms:item/throw/he_alt_posehigh8"
+										}
+									},
+									"on_false": {
+										"type": "minecraft:model",
+										"model": "firearms:item/throw/he_alt_posehigh8"
+									}
+								}
+							}
+						],
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "firearms:item/throw/he_alt_pose0"
+						}
+					},
+					"on_false": {
+						"type": "minecraft:model",
+						"model": "firearms:item/throw/he_alt_pose0"
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model",
+			"model": "firearms:item/throw/he_alt_0"
+		}
+	}
+}

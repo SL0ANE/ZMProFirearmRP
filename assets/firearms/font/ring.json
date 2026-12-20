@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "firearms:font/ring.png",
+      "ascent": -1,
+      "height": 4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "firearms:font/ring_move.png",
+      "height": 4,
+      "ascent": -1,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

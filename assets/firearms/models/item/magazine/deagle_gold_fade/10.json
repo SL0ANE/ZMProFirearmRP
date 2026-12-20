@@ -1,0 +1,10 @@
+{
+  "parent": "firearms:item/magazine/deagle_gold",
+  "textures": {
+    "skin": {
+      "sprite": "firearms:item/magazine/deagle_gold_fade/10",
+      "force_translucent": true
+    },
+    "particle": "firearms:item/deagle_gold"
+  }
+}

@@ -1,0 +1,76 @@
+{
+	"textures": {
+		"case": "firearms:item/casing/bullet",
+		"particle": "firearms:item/casing/bullet"
+	},
+	"elements": [
+		{
+			"from": [
+				7.5,
+				7,
+				7.5
+			],
+			"to": [
+				8.5,
+				9,
+				8.5
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						1,
+						2
+					],
+					"texture": "#case"
+				},
+				"east": {
+					"uv": [
+						1,
+						0,
+						2,
+						2
+					],
+					"texture": "#case"
+				},
+				"south": {
+					"uv": [
+						0,
+						2,
+						1,
+						4
+					],
+					"texture": "#case"
+				},
+				"west": {
+					"uv": [
+						2,
+						0,
+						3,
+						2
+					],
+					"texture": "#case"
+				},
+				"up": {
+					"uv": [
+						1,
+						2,
+						2,
+						3
+					],
+					"texture": "#case"
+				},
+				"down": {
+					"uv": [
+						2,
+						2,
+						3,
+						3
+					],
+					"texture": "#case"
+				}
+			}
+		}
+	]
+}

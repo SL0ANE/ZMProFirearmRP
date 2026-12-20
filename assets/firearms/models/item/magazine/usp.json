@@ -1,0 +1,85 @@
+{
+  "textures": {
+    "skin": "firearms:item/usp",
+    "particle": "#skin"
+  },
+  "elements": [
+    {
+      "from": [
+        7.61,
+        5.55,
+        7.1
+      ],
+      "to": [
+        8.39,
+        10.45,
+        8.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            8,
+            10,
+            13
+          ],
+          "texture": "#skin"
+        },
+        "east": {
+          "uv": [
+            0,
+            4,
+            2,
+            9
+          ],
+          "texture": "#skin"
+        },
+        "south": {
+          "uv": [
+            0,
+            10,
+            1,
+            15
+          ],
+          "texture": "#skin"
+        },
+        "west": {
+          "uv": [
+            2,
+            4,
+            4,
+            9
+          ],
+          "texture": "#skin"
+        },
+        "up": {
+          "uv": [
+            7,
+            0,
+            8,
+            2
+          ],
+          "texture": "#skin"
+        },
+        "down": {
+          "uv": [
+            7,
+            2,
+            8,
+            4
+          ],
+          "texture": "#skin"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          9.45,
+          6
+        ],
+        "axis": "x",
+        "angle": -22.5
+      }
+    }
+  ]
+}
