@@ -8,7 +8,7 @@
 
 1. 下载[资源包 ZIP](https://github.com/SL0ANE/ZMProFirearmRP/archive/refs/heads/main.zip) 并解压。将含有 `pack.mcmeta` 和 `assets` 的文件夹命名为 `ZMProFirearm`，放入游戏的 `resourcepacks` 目录。
 2. 在「选项 → 资源包」中启用 ZMProFirearm。若其他资源包也修改了物品着色器，请将本包置于其上方。
-3. 进入已安装[数据包和 Bookshelf 射线模块](https://github.com/SL0ANE/ZMProFirearmDP#安装)的世界，执行 `/function firearms:give` 领取基础枪械、投掷物和假人刷怪蛋。多人游戏中每位玩家都需要启用资源包。
+3. 进入已安装[内置 Bookshelf 的 ZMProFirearm 数据包](https://github.com/SL0ANE/ZMProFirearmDP#安装)的世界，执行 `/function firearms:give` 领取基础枪械、投掷物和假人刷怪蛋。多人游戏中每位玩家都需要启用资源包。
 
 启用后会隐藏原版准星，动态准星需要配套数据包。更新资源包后可按 F3 + T 重新加载。
 
