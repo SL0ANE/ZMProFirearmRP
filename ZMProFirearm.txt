@@ -1,7 +1,7 @@
 ZMProFirearm    /    Minecraft Java 26.4
 
 基础款 · 15 件
-/function firearms:give   一次领取全部基础款，物品栏请留 15 格。
+/function firearms:give   一次领取 15 款基础枪械、三种投掷物各 16 个及两种假人刷怪蛋，物品栏请留 20 格。
 
 /function firearms:get/usp    USP
 /function firearms:get/ak    AK-47
@@ -48,4 +48,4 @@ https://github.com/SL0ANE/Loy-s-Goodies
 /function firearms:get/flashbang      闪光弹 ×16
 /function firearms:get/smoke          烟雾弹 ×16
 
-主手按住使用键准备，松开投出。松开时潜行可轻投，切换快捷栏会取消。创造模式不消耗。原有 /function firearms:give 不包含投掷物。
+主手按住使用键准备，松开投出。松开时潜行可轻投，切换快捷栏会取消。创造模式不消耗。/function firearms:give 已包含三种基础投掷物，也可单独领取。

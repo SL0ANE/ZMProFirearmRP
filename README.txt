@@ -1,7 +1,7 @@
 ZMProFirearm    /    Minecraft Java 26.4
 
 在“选项 → 资源包”中启用 ZMProFirearm 资源包，进入已安装 ZMProFirearm 数据包和 Bookshelf 射线模块的世界。
-用 /function firearms:give 领取 15 款基础物品。单款与额外外观的命令见同目录下的 ZMProFirearm.txt。
+用 /function firearms:give 领取 15 款基础枪械、高爆手雷/闪光弹/烟雾弹各 16 个和两种假人刷怪蛋。单款与额外外观的命令见同目录下的 ZMProFirearm.txt。
 主手右键开火。AK-47、M4A1-S、FAMAS、MAC-10、P90 支持按住右键，其余款式每次按下发射一次。
 潜行会让模型居中。潜行右键仍然开火。
 按“交换副手物品”键换弹（原版默认 F，可改键）。两手原物品会在下一次游戏刻恢复，换弹在主手完成，切走会中断。
@@ -57,7 +57,7 @@ NOVA 与 Shotgun 的动作
 /function firearms:get/flashbang      闪光弹 ×16
 /function firearms:get/smoke          烟雾弹 ×16
 
-主手按住使用键准备，松开投出。松开时潜行可轻投，切换快捷栏会取消。创造模式不消耗。原有 /function firearms:give 不包含投掷物。
+主手按住使用键准备，松开投出。松开时潜行可轻投，切换快捷栏会取消。创造模式不消耗。/function firearms:give 已包含三种基础投掷物，也可单独领取。
 离手时按服务器记录的实际速度叠加三轴惯性，移动、跳落、击退、滑行和乘车都会影响轨迹。潜行只降低手抛速度，惯性不打折。不会把传送前后的坐标差当成速度。
 手持物品先拉环 8 刻，再后摆 8 刻，长按保持蓄势。自己视角下，普通投掷向后上方摆，潜行轻投向后下方摆，按住期间可随时切换。其他客户端观察时使用普通后摆。松开立即投出，不等待动画结束。
 

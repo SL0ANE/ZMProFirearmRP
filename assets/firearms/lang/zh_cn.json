@@ -195,5 +195,11 @@
 	"firearms.throw.soft": "松开轻投",
 	"firearms.throw.he.tip": "反弹  ·  可破坏脆弱方块",
 	"firearms.throw.flashbang.tip": "反弹  ·  致盲视线内的玩家与假人",
-	"firearms.throw.smoke.tip": "停稳后展开  ·  遮挡视野"
+	"firearms.throw.smoke.tip": "停稳后展开  ·  遮挡视野",
+	"firearms.message.kit.received": "装备已领取",
+	"firearms.message.kit.fire": "开火",
+	"firearms.message.kit.automatic": " · 自动枪械按住连发",
+	"firearms.message.kit.aim": "瞄准",
+	"firearms.message.kit.reload": "换弹",
+	"firearms.message.kit.throw": "按住准备，松开投掷"
 }

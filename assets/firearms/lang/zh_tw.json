@@ -195,5 +195,11 @@
 	"firearms.throw.soft": "放開輕投",
 	"firearms.throw.he.tip": "反彈  ·  可破壞脆弱方塊",
 	"firearms.throw.flashbang.tip": "反彈  ·  致盲視線內的玩家與假人",
-	"firearms.throw.smoke.tip": "停穩後展開  ·  遮擋視野"
+	"firearms.throw.smoke.tip": "停穩後展開  ·  遮擋視野",
+	"firearms.message.kit.received": "裝備已領取",
+	"firearms.message.kit.fire": "開火",
+	"firearms.message.kit.automatic": " · 自動槍械按住連發",
+	"firearms.message.kit.aim": "瞄準",
+	"firearms.message.kit.reload": "換彈",
+	"firearms.message.kit.throw": "按住準備，放開投擲"
 }

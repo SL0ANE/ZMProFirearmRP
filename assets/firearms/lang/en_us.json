@@ -195,5 +195,11 @@
 	"firearms.throw.soft": "Release for a short throw",
 	"firearms.throw.he.tip": "Bounces  ·  Damages fragile blocks",
 	"firearms.throw.flashbang.tip": "Bounces  ·  Blinds players and bots in sight",
-	"firearms.throw.smoke.tip": "Spreads when settled  ·  Blocks vision"
+	"firearms.throw.smoke.tip": "Spreads when settled  ·  Blocks vision",
+	"firearms.message.kit.received": "Kit received",
+	"firearms.message.kit.fire": "Fire",
+	"firearms.message.kit.automatic": " · hold for auto",
+	"firearms.message.kit.aim": "Aim",
+	"firearms.message.kit.reload": "Reload",
+	"firearms.message.kit.throw": "Hold, then release to throw"
 }
